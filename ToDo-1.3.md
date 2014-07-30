@@ -19,9 +19,9 @@ Sprint 1
     - [ ] ESA initial setup (pvital)
     
 1. **UI**
-    - [ ] PCI passthrough
-    - [ ] Host sensors data visualization
-    - [ ] ESA initial setup
+    - [ ] PCI passthrough (YuXin)
+    - [ ] Host sensors data visualization (Hong Liang)
+    - [ ] ESA initial setup (Wang Wen)
     - [ ] User management (Might be deferred)
     
 Sprint 2
