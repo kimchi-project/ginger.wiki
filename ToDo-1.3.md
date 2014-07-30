@@ -19,10 +19,10 @@ Sprint 1
     - [ ] ESA initial setup (pvital)
     
 1. **UI**
-    - [ ] User management
     - [ ] PCI passthrough
     - [ ] Host sensors data visualization
     - [ ] ESA initial setup
+    - [ ] User management
     
 Sprint 2
 ------------
