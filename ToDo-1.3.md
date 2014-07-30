@@ -22,7 +22,7 @@ Sprint 1
     - [ ] PCI passthrough
     - [ ] Host sensors data visualization
     - [ ] ESA initial setup
-    - [ ] User management
+    - [ ] User management (Might be deferred)
     
 Sprint 2
 ------------
