@@ -14,15 +14,14 @@
 Sprint 1 
 ------------
 1. **Backend**
-    - [ ] PCI (device) passthrough (zhshzhou)
-    - [ ] Host sensors data visualization (christyp)
-    - [ ] ESA initial setup (pvital)
+    - [x] PCI (device) passthrough (zhshzhou)
+    - [X] Host sensors data visualization (christyp)
+    - [ ] IBM SEP initial setup (pvital)
     
 1. **UI**
     - [ ] PCI passthrough (YuXin)
     - [ ] Host sensors data visualization (Hong Liang)
-    - [ ] ESA initial setup (Wang Wen)
-    - [ ] User management (Might be deferred)
+    - [ ] IBM SEP initial setup (Wang Wen)
     
 Sprint 2
 ------------
