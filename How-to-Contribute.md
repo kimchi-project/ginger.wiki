@@ -25,8 +25,8 @@ Patches should be sent using **git-send-email** (use your Linux distro package m
     makepatch = format-patch --subject-prefix=\"PATCH\" --cover-letter
     askreview = send-email --no-signed-off-cc --smtp-server <your SMTP server> --from \"<your email address>\" --thread –annotate
 [sendemail]
-    to = Ginger Devel <ginger-devel@yahoogroups.com>
-    cc = hou Zheng Sheng Zhou <zhshzou@linux.vnet.ibm.com>
+    to = Ginger Devel <ginger-dev@yahoogroups.com>
+    cc = Zheng Sheng Zhou <zhshzou@linux.vnet.ibm.com>
     suppresscc = all
 ```
 
