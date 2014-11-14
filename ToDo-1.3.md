@@ -28,11 +28,7 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/g
     
 Sprint 3
 ------------
-1. **Backend**
-    - [ ] OVS support (rotru)
-    - [ ] Network interface bonding (zhshzhou)
-
-2. **UI**
+1. **UI**
     - [ ] User management (wenwang)
 
 Sprint 4
