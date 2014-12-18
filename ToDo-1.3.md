@@ -29,7 +29,7 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/g
 Sprint 3
 ------------
 1. **UI**
-    - [ ] User management (wenwang)
+    - [x] User management (wenwang)
 
 Sprint 4
 ------------
