@@ -2,29 +2,17 @@
 
 | Milestone        | Dates                   |
 | -----------------|:------------------------|
-| TBD              | TBD                     |
-| **GA**           | **TBD**                 |
+| **Code freeze**  | 06/03/2015              |
+| **GA**           | 06/26/2015              |
 
 ### Ginger 1.4 Planning
 
-Sprint 1 
-------------
 1. **Backend**
-    - [ ] TBD
+    - [ ] Host PCI HotPlug
     
 2. **UI**
-    - [X] TBD
+    - [ ] Host PCI HotPlug
 
-Sprint 2
-------------
-TBD
-    
-Sprint 3
-------------
-TBD
-
-Sprint 4
-------------
 Code freeze - only bug fixes and i18n/documentation updates
 
 Check out the bugs targeted for 1.4 release: https://github.com/kimchi-project/ginger/issues?state=open
