@@ -2,9 +2,9 @@ There are several ways to communicate with the Ginger team:
 
 ### E-Mail
   * Mailing Lists:
-     * For developers: ginger-dev@yahoogroups.com
+     * For developers: ginger-dev-list@nongnu.org
   * Subscribe to mail lists:
-     * Send an email to ginger-dev-subscribe@yahoogroups.com to join the mailing list.
+     * Go to https://lists.nongnu.org/mailman/listinfo/ginger-dev-list to join the mailing list.
 
 ### IRC
 
