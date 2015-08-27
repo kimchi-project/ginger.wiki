@@ -11,3 +11,8 @@ There are several ways to communicate with the Ginger team:
   * Server: irc.oftc.net
   * Channel: #kimchi
 
+### Maintainer contact
+
+  * Feel free to contact the project maintainer directly with any questions about Ginger:
+     * Daniel Henrique Barboza: danielhb@linux.vnet.ibm.com or dhbarboza82@gmail.com
+
