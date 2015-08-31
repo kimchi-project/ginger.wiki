@@ -2,7 +2,7 @@ Here are listed all the items we are thinking about to have in Ginger but haven'
 
 * RAID configuration using "iprconfig" 
 * OVS backend
-* network bonding management
+* network bonding management (abhiramkulkarni)
 * Visualize and filter sosreport logs
 * Re-implement UI behavior:
  * Does not hide functionality not supported by host
