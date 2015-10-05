@@ -12,7 +12,7 @@ Need documentation about how to use Git? See this [documentation](http://git-scm
 
 # Submitting changes
 
-All patches are sent through our development mailing list hosted at ginger-dev-list@nongnu.org. 
+All patches are sent through our development mailing list hosted at ginger-dev-list@googlegroups.com. 
 
 Patches should be sent using **git-send-email** (use your Linux distro package manager to get it). A good point of start is described in the steps bellow:
 
@@ -23,7 +23,7 @@ Patches should be sent using **git-send-email** (use your Linux distro package m
     makepatch = format-patch --subject-prefix=\"PATCH\" --cover-letter
     askreview = send-email --no-signed-off-cc --smtp-server <your SMTP server> --from \"<your email address>\" --thread –annotate
 [sendemail]
-    to = Ginger Devel <ginger-dev-list@nongnu.org>
+    to = Ginger Devel <ginger-dev-list@googlegroups.com>
     suppresscc = all
 ```
 
