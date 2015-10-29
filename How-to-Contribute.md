@@ -60,9 +60,9 @@ The *.patch can be changed to a specific patch file, or a list of patches, like:
 Here's a few pointers that guides the reviewing process of all projects under kimchi-project (Ginger and all its plug-ins, Kimchi and WoK):
 
 * Cover letter: unless you're sending a trivial patch (typo fix, etc), we'll require a cover letter explaining:
-- The goal of the contribution.
-- How to test it. Make it easier for the community to test and assert it works.
-- Changelog of the patches (what changed from the last version). This helps the reviewer identifying if a comment he/she made was attended or not
+    * The goal of the contribution.
+    * How to test it. Make it easier for the community to test and assert it works.
+    * Changelog of the patches (what changed from the last version). This helps the reviewer identifying if a comment he/she made was attended to or not.
 
 * Make your patches small. Unless you've changed thousands of lines in the same file, break the contribution in smaller commits to make the review process easier.
 
