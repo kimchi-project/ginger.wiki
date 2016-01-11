@@ -29,7 +29,7 @@ Add into .git/config file the following content (modify the content between \<gr
 
 ```
 [alias]
-    makepatch = format-patch --subject-prefix=\"PATCH\" --cover-letter
+    makepatch = format-patch --subject-prefix=\"PATCH] [Ginger\" --cover-letter
     askreview = send-email --no-signed-off-cc --smtp-server <your SMTP server> --from \"<your email address>\" --thread –annotate
 [sendemail]
     to = Ginger Devel <ginger-dev-list@googlegroups.com>
