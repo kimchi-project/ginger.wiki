@@ -22,9 +22,10 @@ Need documentation about how to use Git? See this [documentation](http://git-scm
 
 All patches are sent through our development mailing list hosted at ginger-dev-list@googlegroups.com. 
 
-Patches should be sent using **git-send-email** (use your Linux distro package manager to get it). A good point of start is described in the steps bellow:
+Patches should be sent using **git-send-email** (use your Linux distro package manager to get it). A good point of start is described in the steps bellow.
 
-1. Add into .git/config file the following content (modify the content between \<greater-than and less-than signs\> with your personal information):
+#### git-sendemail configuration
+Add into .git/config file the following content (modify the content between \<greater-than and less-than signs\> with your personal information):
 
 ```
 [alias]
