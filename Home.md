@@ -1,7 +1,7 @@
 ### Welcome
 Welcome to the Ginger project wiki! 
 
-Ginger is an open source host management plugin to [Kimchi](https://github.com/kimchi-project/kimchi/), that provides an intuitive web panel with common tools for configuring and operating Linux systems.
+Ginger is an open source host management plugin to [Wok](https://github.com/kimchi-project/wok/), that provides an intuitive web panel with common tools for configuring and operating Linux systems.
 
 ### Keep in touch!
 There are lots of ways to work with the team. Find all our channels on the [communications](https://github.com/kimchi-project/ginger/wiki/Communications) page.
