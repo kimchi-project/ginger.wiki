@@ -5,5 +5,5 @@
 - [ ] Manage host services (danielhb)
 
 **UI**
-- [ ] Manage OVS bridges
+- [ ] Manage OVS bridges (samhenri)
 - [ ] Manage host services
