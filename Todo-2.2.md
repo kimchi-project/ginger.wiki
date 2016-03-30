@@ -5,5 +5,6 @@
 - [ ] Manage host services (danielhb)
 
 **UI**
+- [x] SR-IOV (mlx5-core) (peterpennings)
 - [ ] Manage OVS bridges (samhenri)
 - [ ] Manage host services
