@@ -43,6 +43,19 @@ Please, make sure to test on different browsers and also on mobile ones
 | Network Configuration: Delete interface        |      |      |              |           |
 | Network Configuration: Restart interface       |      |      |              |           |
 |       **Storage Tab**      |
+| Volume Group: Details       |      |      |              |           |
+| Volume Group: Add VG        |      |      |              |           |
+| Volume Group: Resize VG     |      |      |              |           |
+| Volume Group: Delete VG     |      |      |              |           |
+| File Systems: Info          |      |      |              |           |
+| File Systems: Mount         |      |      |              |           |
+| File Systems: Unmount       |      |      |              |           |
+| Swap Devices: Info          |      |      |              |           |
+| Swap Devices: Add           |      |      |              |           |
+| Swap Devices: Delete        |      |      |              |           |
+| Storage Devices: Info       |      |      |              |           |
+| SAN Adapters: Info          |      |      |              |           |
+| iSCSI: Info                 |      |      |              |           |
 |       **System Services Tab**      |
 |       **Administration Tab**      |
 |       **Server Tab**      |
