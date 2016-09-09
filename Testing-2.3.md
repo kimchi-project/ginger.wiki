@@ -57,5 +57,31 @@ Please, make sure to test on different browsers and also on mobile ones
 | SAN Adapters: Info          |      |      |              |           |
 | iSCSI: Info                 |      |      |              |           |
 |       **System Services Tab**      |
+| System Services: Details    |      |      |              |           |
+| System Services: Start      |      |      |              |           |
+| System Services: Stop       |      |      |              |           |
+| System Services: Restart    |      |      |              |           |
+| System Services: Autostart  |      |      |              |           |
+| System Services: Autostart  |      |      |              |           |
+| System Modules: Details     |      |      |              |           |
+| System Modules: Load Modules |      |      |              |           |
+| System Modules: Unload      |      |      |              |           |
 |       **Administration Tab**      |
+| Audit Rules: Details     |      |      |              |           |
+| Audit Rules: Load        |      |      |              |           |
+| Audit Rules: Unload      |      |      |              |           |
+| Audit Rules: Persist     |      |      |              |           |
+| Audit Rules: Unpersist   |      |      |              |           |
+| Configuration Backup: Generate Default Backup     |      |      |              |           |
+| Configuration Backup: Generate Custom Backup     |      |      |              |           |
+| Configuration Backup: Paths     |      |      |              |           |
+| Configuration Backup: Download     |      |      |              |           |
+| Configuration Backup: Remove     |      |      |              |           |
+| User Management: Add User        |      |      |              |           |
+| User Management: Remove User     |      |      |              |           |
+| User Management: Change Password |      |      |              |           |
 |       **Server Tab**      |
+| System Platform Management: Add Server |      |      |              |           |
+| System Platform Management: Power On   |      |      |              |           |
+| System Platform Management: Power Off  |      |      |              |           |
+| System Platform Management: Update IPMI credentials |      |      |              |           |
