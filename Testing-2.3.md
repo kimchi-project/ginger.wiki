@@ -19,7 +19,7 @@ Please, make sure to test on different browsers and also on mobile ones
 |         **Build/Install**         |
 | autogen                       |      |      |              |           | OK |
 | make                          |      |      |              |           | OK |
-| make check                    |      |      |              |           |         |
+| make check                    |      |      |              |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
 | make rpm / make deb           |      |      |              |           |    |
 | rpm / deb install             |      |      |              |           |    |
 | rpm / deb uninstall           |      |      |              |           |    |
