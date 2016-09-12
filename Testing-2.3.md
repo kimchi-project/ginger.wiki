@@ -14,74 +14,74 @@
 =======================
 Please, make sure to test on different browsers and also on mobile ones    
 
-| Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP |
-| ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
+| Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP | CentOS 7 |
+| ----------------------------- |:--------:|:---------:|:------------:|:-------------:|:--------:|
 |         **Build/Install**         |
-| autogen                       |      |      |              |           |
-| make                          |      |      |              |           |
-| make check                    |      |      |              |           |     
-| make rpm / make deb           |      |      |              |           |
-| rpm / deb install             |      |      |              |           |
-| rpm / deb uninstall           |      |      |              |           |
-| autogen from dist tarball     |      |      |              |           |
-| make from dist tarball        |      |      |              |           |
-| make check from dist tarball  |      |      |              |           |
-| make rpm from dist tarball    |      |      |              |           |
-| service wokd start         |      |      |              |           |
+| autogen                       |      |      |              |           |    |
+| make                          |      |      |              |           |    |
+| make check                    |      |      |              |           |         |
+| make rpm / make deb           |      |      |              |           |    |
+| rpm / deb install             |      |      |              |           |    |
+| rpm / deb uninstall           |      |      |              |           |    |
+| autogen from dist tarball     |      |      |              |           |    |
+| make from dist tarball        |      |      |              |           |    |
+| make check from dist tarball  |      |      |              |           |    |
+| make rpm from dist tarball    |      |      |              |           |    |
+| service wokd start         |      |      |              |           |    |
 |       **Network Tab**      |
-| Global Network Configuration: Edit gateway       |      |      |              |           |
-| Global Network Configuration: Add new DNS server |      |      |              |           |
-| Global Network Configuration: Edit DNS server    |      |      |              |           |
-| Global Network Configuration: Delete DNS server  |      |      |              |           |
-| Network Configuration: View interfaces    |      |      |              |           |
-| Network Configuration: Filter interfaces  |      |      |              |           |
-| Network Configuration: Add BOND interface |      |      |              |           |
-| Network Configuration: Add VLAN interface |      |      |              |           |
-| Network Configuration: Edit interface settings |      |      |              |           |
-| Network Configuration: Bring interface up      |      |      |              |           |
-| Network Configuration: Bring interface down    |      |      |              |           |
-| Network Configuration: Delete interface        |      |      |              |           |
-| Network Configuration: Restart interface       |      |      |              |           |
+| Global Network Configuration: Edit gateway       |      |      |              |           |    |
+| Global Network Configuration: Add new DNS server |      |      |              |           |    |
+| Global Network Configuration: Edit DNS server    |      |      |              |           |    |
+| Global Network Configuration: Delete DNS server  |      |      |              |           |    |
+| Network Configuration: View interfaces    |      |      |              |           |    |
+| Network Configuration: Filter interfaces  |      |      |              |           |    |
+| Network Configuration: Add BOND interface |      |      |              |           |    |
+| Network Configuration: Add VLAN interface |      |      |              |           |    |
+| Network Configuration: Edit interface settings |      |      |              |           |    |
+| Network Configuration: Bring interface up      |      |      |              |           |    |
+| Network Configuration: Bring interface down    |      |      |              |           |    |
+| Network Configuration: Delete interface        |      |      |              |           |    |
+| Network Configuration: Restart interface       |      |      |              |           |    |
 |       **Storage Tab**      |
-| Volume Group: Details       |      |      |              |           |
-| Volume Group: Add VG        |      |      |              |           |
-| Volume Group: Resize VG     |      |      |              |           |
-| Volume Group: Delete VG     |      |      |              |           |
-| File Systems: Info          |      |      |              |           |
-| File Systems: Mount         |      |      |              |           |
-| File Systems: Unmount       |      |      |              |           |
-| Swap Devices: Info          |      |      |              |           |
-| Swap Devices: Add           |      |      |              |           |
-| Swap Devices: Delete        |      |      |              |           |
-| Storage Devices: Info       |      |      |              |           |
-| SAN Adapters: Info          |      |      |              |           |
-| iSCSI: Info                 |      |      |              |           |
+| Volume Group: Details       |      |      |              |           |    |
+| Volume Group: Add VG        |      |      |              |           |    |
+| Volume Group: Resize VG     |      |      |              |           |    |
+| Volume Group: Delete VG     |      |      |              |           |    |
+| File Systems: Info          |      |      |              |           |    |
+| File Systems: Mount         |      |      |              |           |    |
+| File Systems: Unmount       |      |      |              |           |    |
+| Swap Devices: Info          |      |      |              |           |    |
+| Swap Devices: Add           |      |      |              |           |    |
+| Swap Devices: Delete        |      |      |              |           |    |
+| Storage Devices: Info       |      |      |              |           |    |
+| SAN Adapters: Info          |      |      |              |           |    |
+| iSCSI: Info                 |      |      |              |           |    |
 |       **System Services Tab**      |
-| System Services: Details    |      |      |              |           |
-| System Services: Start      |      |      |              |           |
-| System Services: Stop       |      |      |              |           |
-| System Services: Restart    |      |      |              |           |
-| System Services: Autostart  |      |      |              |           |
-| System Services: Autostart  |      |      |              |           |
-| System Modules: Details     |      |      |              |           |
-| System Modules: Load Modules |      |      |              |           |
-| System Modules: Unload      |      |      |              |           |
+| System Services: Details    |      |      |              |           |    |
+| System Services: Start      |      |      |              |           |    |
+| System Services: Stop       |      |      |              |           |    |
+| System Services: Restart    |      |      |              |           |    |
+| System Services: Autostart  |      |      |              |           |    |
+| System Services: Autostart  |      |      |              |           |    |
+| System Modules: Details     |      |      |              |           |    |
+| System Modules: Load Modules |      |      |              |           |    |
+| System Modules: Unload      |      |      |              |           |    |
 |       **Administration Tab**      |
-| Audit Rules: Details     |      |      |              |           |
-| Audit Rules: Load        |      |      |              |           |
-| Audit Rules: Unload      |      |      |              |           |
-| Audit Rules: Persist     |      |      |              |           |
-| Audit Rules: Unpersist   |      |      |              |           |
-| Configuration Backup: Generate Default Backup     |      |      |              |           |
-| Configuration Backup: Generate Custom Backup     |      |      |              |           |
-| Configuration Backup: Paths     |      |      |              |           |
-| Configuration Backup: Download     |      |      |              |           |
-| Configuration Backup: Remove     |      |      |              |           |
-| User Management: Add User        |      |      |              |           |
-| User Management: Remove User     |      |      |              |           |
-| User Management: Change Password |      |      |              |           |
+| Audit Rules: Details     |      |      |              |           |    |
+| Audit Rules: Load        |      |      |              |           |    |
+| Audit Rules: Unload      |      |      |              |           |    |
+| Audit Rules: Persist     |      |      |              |           |    |
+| Audit Rules: Unpersist   |      |      |              |           |    |
+| Configuration Backup: Generate Default Backup     |      |      |              |           |    |
+| Configuration Backup: Generate Custom Backup     |      |      |              |           |    |
+| Configuration Backup: Paths     |      |      |              |           |    |
+| Configuration Backup: Download     |      |      |              |           |    |
+| Configuration Backup: Remove     |      |      |              |           |    |
+| User Management: Add User        |      |      |              |           |    |
+| User Management: Remove User     |      |      |              |           |    |
+| User Management: Change Password |      |      |              |           |    |
 |       **Server Tab**      |
-| System Platform Management: Add Server |      |      |              |           |
-| System Platform Management: Power On   |      |      |              |           |
-| System Platform Management: Power Off  |      |      |              |           |
-| System Platform Management: Update IPMI credentials |      |      |              |           |
+| System Platform Management: Add Server |      |      |              |           |    |
+| System Platform Management: Power On   |      |      |              |           |    |
+| System Platform Management: Power Off  |      |      |              |           |    |
+| System Platform Management: Update IPMI credentials |      |      |              |        |       |
