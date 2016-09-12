@@ -23,10 +23,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm / make deb           |      |      |              |           | OK |
 | rpm / deb install             |      |      |              |           | OK |
 | rpm / deb uninstall           |      |      |              |           | OK |
-| autogen from dist tarball     |      |      |              |           |    |
-| make from dist tarball        |      |      |              |           |    |
-| make check from dist tarball  |      |      |              |           |    |
-| make rpm from dist tarball    |      |      |              |           |    |
+| autogen from dist tarball     |      |      |              |           | OK |
+| make from dist tarball        |      |      |              |           | OK |
+| make check from dist tarball  |      |      |              |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
+| make rpm from dist tarball    |      |      |              |           | OK |
 | service wokd start            |      |      |              |           | OK |
 |       **Network Tab**      |
 | Global Network Configuration: Edit gateway       |      |      |              |           |    |
