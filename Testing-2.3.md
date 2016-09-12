@@ -20,14 +20,14 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen                       |      |      |              |           | OK |
 | make                          |      |      |              |           | OK |
 | make check                    |      |      |              |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
-| make rpm / make deb           |      |      |              |           |    |
-| rpm / deb install             |      |      |              |           |    |
-| rpm / deb uninstall           |      |      |              |           |    |
+| make rpm / make deb           |      |      |              |           | OK |
+| rpm / deb install             |      |      |              |           | OK |
+| rpm / deb uninstall           |      |      |              |           | OK |
 | autogen from dist tarball     |      |      |              |           |    |
 | make from dist tarball        |      |      |              |           |    |
 | make check from dist tarball  |      |      |              |           |    |
 | make rpm from dist tarball    |      |      |              |           |    |
-| service wokd start         |      |      |              |           |    |
+| service wokd start            |      |      |              |           | OK |
 |       **Network Tab**      |
 | Global Network Configuration: Edit gateway       |      |      |              |           |    |
 | Global Network Configuration: Add new DNS server |      |      |              |           |    |
