@@ -17,9 +17,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP | CentOS 7 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|:--------:|
 |         **Build/Install**         |
-| autogen                       |      |      |              |           | OK |
-| make                          |      |      |              |           | OK |
-| make check                    |      |      |              |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
+| autogen                       |      | OK |              |           | OK |
+| make                          |      | OK |              |           | OK |
+| make check                    |      |[#388](https://github.com/kimchi-project/ginger/issues/388)|              |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
 | make rpm / make deb           |      |      |              |           | OK |
 | rpm / deb install             |      |      |              |           | OK |
 | rpm / deb uninstall           |      |      |              |           | OK |
