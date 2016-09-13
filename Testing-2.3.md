@@ -35,12 +35,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Global Network Configuration: Delete DNS server  |      | OK | OK |    |    |
 | Network Configuration: View interfaces           |      | OK | OK |    |    |
 | Network Configuration: Filter interfaces         |      | OK | OK |    |    |
-| Network Configuration: Add BOND interface        |      |      | N/A |    |    |
-| Network Configuration: Add VLAN interface        |      |      | N/A |    |    |
+| Network Configuration: Add BOND interface        |      |      | [#395] (https://github.com/kimchi-project/ginger/issues/395) |    |    |
+| Network Configuration: Add VLAN interface        |      |      | [#395] (https://github.com/kimchi-project/ginger/issues/395) |    |    |
 | Network Configuration: Edit interface settings   |      |      | [#390] (https://github.com/kimchi-project/ginger/issues/390) |    |    |
 | Network Configuration: Bring interface up        |      |      | [#393] (https://github.com/kimchi-project/ginger/issues/393) |    |    |
 | Network Configuration: Bring interface down      |      |      | [#393] (https://github.com/kimchi-project/ginger/issues/393) |    |    |
-| Network Configuration: Delete interface          |      |      | N/A |    |    |
+| Network Configuration: Delete interface          |      |      | [#394] (https://github.com/kimchi-project/ginger/issues/394) |    |    |
 | Network Configuration: Restart interface         |      |      | [#393] (https://github.com/kimchi-project/ginger/issues/393) |    |    |
 | **Storage Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Volume Group: Details       |      |      |              |           |    |
