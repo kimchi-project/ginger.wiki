@@ -21,12 +21,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | make                          |      | OK |              |           | OK |
 | make check                    |      |[#388](https://github.com/kimchi-project/ginger/issues/388)|              |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
 | make rpm / make deb           |      |[#391](https://github.com/kimchi-project/ginger/issues/391)|              |           | OK |
-| rpm / deb install             |      |      |              |           | OK |
-| rpm / deb uninstall           |      |      |              |           | OK |
-| autogen from dist tarball     |      |      |              |           | OK |
-| make from dist tarball        |      |      |              |           | OK |
-| make check from dist tarball  |      |      |              |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
-| make rpm from dist tarball    |      |      |              |           | OK |
+| rpm / deb install             |      | OK |              |           | OK |
+| rpm / deb uninstall           |      | OK |              |           | OK |
+| autogen from dist tarball     |      | OK |              |           | OK |
+| make from dist tarball        |      | OK |              |           | OK |
+| make check from dist tarball  |      |[#388](https://github.com/kimchi-project/ginger/issues/388)|              |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
+| make rpm from dist tarball    |      |[#392](https://github.com/kimchi-project/ginger/issues/392)|              |           | OK |
 | service wokd start            |      |      |              |           | OK |
 | **Network Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Global Network Configuration: Edit gateway       |      |      |              |           |    |
