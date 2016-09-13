@@ -40,13 +40,13 @@ Please, make sure to test on different browsers and also on mobile ones
 | Network Configuration: Edit interface settings   |      | OK | [#390] (https://github.com/kimchi-project/ginger/issues/390) |    |    |
 | Network Configuration: Bring interface up        |      |[#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) |    |    |
 | Network Configuration: Bring interface down      |      | Depends on [#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) |    |    |
-| Network Configuration: Delete interface          |      | Ok | [#394] (https://github.com/kimchi-project/ginger/issues/394) |    |    |
+| Network Configuration: Delete interface          |      | OK | [#394] (https://github.com/kimchi-project/ginger/issues/394) |    |    |
 | Network Configuration: Restart interface         |      |Depends on [#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) |    |    |
 | **Storage Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| Volume Group: Details       |      |      |              |           |    |
-| Volume Group: Add VG        |      |      |              |           |    |
-| Volume Group: Resize VG     |      |      |              |           |    |
-| Volume Group: Delete VG     |      |      |              |           |    |
+| Volume Group: Details       |      | OK |              |           |    |
+| Volume Group: Add VG        |      |[#398] (https://github.com/kimchi-project/ginger/issues/398)|              |           |    |
+| Volume Group: Resize VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)|              |           |    |
+| Volume Group: Delete VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)|              |           |    |
 | File Systems: Info          |      |      |              |           |    |
 | File Systems: Mount         |      |      |              |           |    |
 | File Systems: Unmount       |      |      |              |           |    |
