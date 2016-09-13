@@ -35,7 +35,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Global Network Configuration: Delete DNS server  |      | OK | OK |    |    |
 | Network Configuration: View interfaces           |      | OK | OK |    |    |
 | Network Configuration: Filter interfaces         |      | OK | OK |    |    |
-| Network Configuration: Add BOND interface        |      |      | [#395] (https://github.com/kimchi-project/ginger/issues/395) |    |    |
+| Network Configuration: Add BOND interface        |      |[#396] (https://github.com/kimchi-project/ginger/issues/396)| [#395] (https://github.com/kimchi-project/ginger/issues/395) |    |    |
 | Network Configuration: Add VLAN interface        |      |      | [#395] (https://github.com/kimchi-project/ginger/issues/395) |    |    |
 | Network Configuration: Edit interface settings   |      |      | [#390] (https://github.com/kimchi-project/ginger/issues/390) |    |    |
 | Network Configuration: Bring interface up        |      |      | [#393] (https://github.com/kimchi-project/ginger/issues/393) |    |    |
