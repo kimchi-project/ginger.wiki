@@ -17,31 +17,31 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP | CentOS 7 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|:--------:|
 |         **Build/Install**         |
-| autogen                       |      | OK |              |           | OK |
-| make                          |      | OK |              |           | OK |
-| make check                    |      |[#388](https://github.com/kimchi-project/ginger/issues/388)|              |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
-| make rpm / make deb           |      |[#391](https://github.com/kimchi-project/ginger/issues/391)|              |           | OK |
-| rpm / deb install             |      | OK |              |           | OK |
-| rpm / deb uninstall           |      | OK |              |           | OK |
-| autogen from dist tarball     |      | OK |              |           | OK |
-| make from dist tarball        |      | OK |              |           | OK |
-| make check from dist tarball  |      |[#388](https://github.com/kimchi-project/ginger/issues/388)|              |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
-| make rpm from dist tarball    |      |[#392](https://github.com/kimchi-project/ginger/issues/392)|              |           | OK |
-| service wokd start            |      | OK |              |           | OK |
+| autogen                       |      | OK | OK |           | OK |
+| make                          |      | OK | OK |           | OK |
+| make check                    |      |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
+| make rpm / make deb           |      |[#391](https://github.com/kimchi-project/ginger/issues/391)| OK |           | OK |
+| rpm / deb install             |      | OK | OK |           | OK |
+| rpm / deb uninstall           |      | OK | OK |           | OK |
+| autogen from dist tarball     |      | OK | OK |           | OK |
+| make from dist tarball        |      | OK | OK |           | OK |
+| make check from dist tarball  |      |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
+| make rpm from dist tarball    |      |[#392](https://github.com/kimchi-project/ginger/issues/392)| OK |           | OK |
+| service wokd start            |      | OK | OK |           | OK |
 | **Network Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| Global Network Configuration: Edit gateway       |      | OK |              |           |    |
-| Global Network Configuration: Add new DNS server |      | OK |              |           |    |
-| Global Network Configuration: Edit DNS server    |      | OK |              |           |    |
-| Global Network Configuration: Delete DNS server  |      | OK |              |           |    |
-| Network Configuration: View interfaces    |      | OK |              |           |    |
-| Network Configuration: Filter interfaces  |      | OK |              |           |    |
-| Network Configuration: Add BOND interface |      |      |              |           |    |
-| Network Configuration: Add VLAN interface |      |      |              |           |    |
-| Network Configuration: Edit interface settings |      |      |              |           |    |
-| Network Configuration: Bring interface up      |      |      |              |           |    |
-| Network Configuration: Bring interface down    |      |      |              |           |    |
-| Network Configuration: Delete interface        |      |      |              |           |    |
-| Network Configuration: Restart interface       |      |      |              |           |    |
+| Global Network Configuration: Edit gateway       |      | OK | OK |    |    |
+| Global Network Configuration: Add new DNS server |      | OK | OK |    |    |
+| Global Network Configuration: Edit DNS server    |      | OK | OK |    |    |
+| Global Network Configuration: Delete DNS server  |      | OK | OK |    |    |
+| Network Configuration: View interfaces           |      | OK | OK |    |    |
+| Network Configuration: Filter interfaces         |      | OK | OK |    |    |
+| Network Configuration: Add BOND interface        |      |      | N/A |    |    |
+| Network Configuration: Add VLAN interface        |      |      | N/A |    |    |
+| Network Configuration: Edit interface settings   |      |      | [#390] (https://github.com/kimchi-project/ginger/issues/390) |    |    |
+| Network Configuration: Bring interface up        |      |      | [#393] (https://github.com/kimchi-project/ginger/issues/393) |    |    |
+| Network Configuration: Bring interface down      |      |      | [#393] (https://github.com/kimchi-project/ginger/issues/393) |    |    |
+| Network Configuration: Delete interface          |      |      | N/A |    |    |
+| Network Configuration: Restart interface         |      |      | [#393] (https://github.com/kimchi-project/ginger/issues/393) |    |    |
 | **Storage Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Volume Group: Details       |      |      |              |           |    |
 | Volume Group: Add VG        |      |      |              |           |    |
