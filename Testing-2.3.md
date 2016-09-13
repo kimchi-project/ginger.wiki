@@ -29,12 +29,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm from dist tarball    |      |[#392](https://github.com/kimchi-project/ginger/issues/392)|              |           | OK |
 | service wokd start            |      | OK |              |           | OK |
 | **Network Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| Global Network Configuration: Edit gateway       |      |      |              |           |    |
-| Global Network Configuration: Add new DNS server |      |      |              |           |    |
-| Global Network Configuration: Edit DNS server    |      |      |              |           |    |
-| Global Network Configuration: Delete DNS server  |      |      |              |           |    |
-| Network Configuration: View interfaces    |      |      |              |           |    |
-| Network Configuration: Filter interfaces  |      |      |              |           |    |
+| Global Network Configuration: Edit gateway       |      | OK |              |           |    |
+| Global Network Configuration: Add new DNS server |      | OK |              |           |    |
+| Global Network Configuration: Edit DNS server    |      | OK |              |           |    |
+| Global Network Configuration: Delete DNS server  |      | OK |              |           |    |
+| Network Configuration: View interfaces    |      | OK |              |           |    |
+| Network Configuration: Filter interfaces  |      | OK |              |           |    |
 | Network Configuration: Add BOND interface |      |      |              |           |    |
 | Network Configuration: Add VLAN interface |      |      |              |           |    |
 | Network Configuration: Edit interface settings |      |      |              |           |    |
