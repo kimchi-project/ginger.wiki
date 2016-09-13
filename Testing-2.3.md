@@ -28,7 +28,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check from dist tarball  |      |      |              |           | [#388](https://github.com/kimchi-project/ginger/issues/388) |
 | make rpm from dist tarball    |      |      |              |           | OK |
 | service wokd start            |      |      |              |           | OK |
-|       **Network Tab**      |
+| **Network Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Global Network Configuration: Edit gateway       |      |      |              |           |    |
 | Global Network Configuration: Add new DNS server |      |      |              |           |    |
 | Global Network Configuration: Edit DNS server    |      |      |              |           |    |
@@ -42,7 +42,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Network Configuration: Bring interface down    |      |      |              |           |    |
 | Network Configuration: Delete interface        |      |      |              |           |    |
 | Network Configuration: Restart interface       |      |      |              |           |    |
-|       **Storage Tab**      |
+| **Storage Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Volume Group: Details       |      |      |              |           |    |
 | Volume Group: Add VG        |      |      |              |           |    |
 | Volume Group: Resize VG     |      |      |              |           |    |
@@ -56,7 +56,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Storage Devices: Info       |      |      |              |           |    |
 | SAN Adapters: Info          |      |      |              |           |    |
 | iSCSI: Info                 |      |      |              |           |    |
-|       **System Services Tab**      |
+| **System Services Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Services: Details    |      |      |              |           |    |
 | System Services: Start      |      |      |              |           |    |
 | System Services: Stop       |      |      |              |           |    |
@@ -66,7 +66,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | System Modules: Details     |      |      |              |           |    |
 | System Modules: Load Modules |      |      |              |           |    |
 | System Modules: Unload      |      |      |              |           |    |
-|       **Administration Tab**      |
+| **Administration Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Audit Rules: Details     |      |      |              |           |    |
 | Audit Rules: Load        |      |      |              |           |    |
 | Audit Rules: Unload      |      |      |              |           |    |
@@ -80,7 +80,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | User Management: Add User        |      |      |              |           |    |
 | User Management: Remove User     |      |      |              |           |    |
 | User Management: Change Password |      |      |              |           |    |
-|       **Server Tab**      |
+| **Server Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Platform Management: Add Server |      |      |              |           |    |
 | System Platform Management: Power On   |      |      |              |           |    |
 | System Platform Management: Power Off  |      |      |              |           |    |
