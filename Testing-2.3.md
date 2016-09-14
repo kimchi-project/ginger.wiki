@@ -48,11 +48,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Volume Group: Resize VG     |      | OK | OK |           |    |
 | Volume Group: Delete VG     |      | OK | OK |           |    |
 | File Systems: Info          |      | OK | OK |           |    |
-| File Systems: Mount         |      |      |              |           |    |
-| File Systems: Unmount       |      |      |              |           |    |
+| File Systems: Mount         |      |      | OK |           |    |
+| File Systems: Unmount       |      |      | OK |           |    |
 | Swap Devices: Info          |      | OK |  OK |           |    |
-| Swap Devices: Add           |      | OK |              |           |    |
-| Swap Devices: Delete        |      | OK |              |           |    |
+| Swap Devices: Add           |      | OK |  OK |    |
+| Swap Devices: Delete        |      | OK |  OK |           |    |
 | Storage Devices: Info       |      |[#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] (https://github.com/kimchi-project/ginger/issues/399)|           |    |
 | SAN Adapters: Info          |      | OK | OK |           |    |
 | iSCSI: Info                 |      |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|           |    |
