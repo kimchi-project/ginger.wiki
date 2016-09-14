@@ -81,7 +81,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | User Management: Remove User     |      |      |              |           | OK |
 | User Management: Change Password |      |      |              |           | OK |
 | **Server Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| System Platform Management: Add Server |      |      |              |           | [#408](https://github.com/kimchi-project/ginger/issues/408) |
-| System Platform Management: Power On   |      |      |              |           |    |
-| System Platform Management: Power Off  |      |      |              |           |    |
-| System Platform Management: Update IPMI credentials |      |      |              |        |       |
+| System Platform Management: Add Server |      |      |              |           | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) |
+| System Platform Management: Power On   |      |      |              |           | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
+| System Platform Management: Power Off  |      |      |              |           | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
+| System Platform Management: Update IPMI credentials |      |      |              |        | Depends on V      |
