@@ -43,19 +43,19 @@ Please, make sure to test on different browsers and also on mobile ones
 | Network Configuration: Delete interface          |      | OK | [#394] (https://github.com/kimchi-project/ginger/issues/394) |    |    |
 | Network Configuration: Restart interface         |      |Depends on [#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) |    |    |
 | **Storage Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| Volume Group: Details       |      | OK |              |           |    |
-| Volume Group: Add VG        |      |[#398] (https://github.com/kimchi-project/ginger/issues/398)|              |           |    |
-| Volume Group: Resize VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)|              |           |    |
+| Volume Group: Details       |      | OK | OK |           |    |
+| Volume Group: Add VG        |      |[#398] (https://github.com/kimchi-project/ginger/issues/398)|[#398] (https://github.com/kimchi-project/ginger/issues/398)|           |    |
+| Volume Group: Resize VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)|[#398] (https://github.com/kimchi-project/ginger/issues/398)|           |    |
 | Volume Group: Delete VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)|              |           |    |
-| File Systems: Info          |      |      |              |           |    |
+| File Systems: Info          |      |      | OK |           |    |
 | File Systems: Mount         |      |      |              |           |    |
 | File Systems: Unmount       |      |      |              |           |    |
-| Swap Devices: Info          |      |      |              |           |    |
+| Swap Devices: Info          |      |      |  OK |           |    |
 | Swap Devices: Add           |      |      |              |           |    |
 | Swap Devices: Delete        |      |      |              |           |    |
-| Storage Devices: Info       |      |      |              |           |    |
-| SAN Adapters: Info          |      |      |              |           |    |
-| iSCSI: Info                 |      |      |              |           |    |
+| Storage Devices: Info       |      |      |[#399] (https://github.com/kimchi-project/ginger/issues/399)|           |    |
+| SAN Adapters: Info          |      |      | OK |           |    |
+| iSCSI: Info                 |      |      |[#400] (https://github.com/kimchi-project/ginger/issues/400)|           |    |
 | **System Services Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Services: Details    |      |      |              |           |    |
 | System Services: Start      |      |      |              |           |    |
