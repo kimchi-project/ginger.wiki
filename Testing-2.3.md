@@ -51,8 +51,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | File Systems: Mount         |      |      |              |           |    |
 | File Systems: Unmount       |      |      |              |           |    |
 | Swap Devices: Info          |      | OK |  OK |           |    |
-| Swap Devices: Add           |      |      |              |           |    |
-| Swap Devices: Delete        |      |      |              |           |    |
+| Swap Devices: Add           |      | OK |              |           |    |
+| Swap Devices: Delete        |      | OK |              |           |    |
 | Storage Devices: Info       |      |[#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] (https://github.com/kimchi-project/ginger/issues/399)|           |    |
 | SAN Adapters: Info          |      | OK | OK |           |    |
 | iSCSI: Info                 |      |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|           |    |
