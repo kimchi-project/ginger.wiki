@@ -45,8 +45,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | **Storage Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Volume Group: Details       |      | OK | OK |           |    |
 | Volume Group: Add VG        |      |[#398] (https://github.com/kimchi-project/ginger/issues/398)|[#398] (https://github.com/kimchi-project/ginger/issues/398)|           |    |
-| Volume Group: Resize VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)| OK |           |    |
-| Volume Group: Delete VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)| OK |           |    |
+| Volume Group: Resize VG     |      | OK | OK |           |    |
+| Volume Group: Delete VG     |      | OK | OK |           |    |
 | File Systems: Info          |      | OK | OK |           |    |
 | File Systems: Mount         |      |      |              |           |    |
 | File Systems: Unmount       |      |      |              |           |    |
