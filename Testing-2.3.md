@@ -58,13 +58,13 @@ Please, make sure to test on different browsers and also on mobile ones
 | iSCSI: Info                 |      |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|           |    |
 | **System Services Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Services: Details    |      |      | [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | OK |
-| System Services: Start      |      |      |              |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
-| System Services: Stop       |      |      |              |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
-| System Services: Restart    |      |      |              |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
-| System Services: Autostart  |      |      |              |           | OK |
-| System Modules: Details     |      |      |              |           | OK |
-| System Modules: Load Modules |      |      |              |          | [#405](https://github.com/kimchi-project/ginger/issues/405) |
-| System Modules: Unload      |      |      |              |           | OK |
+| System Services: Start      |      |      | Dependes on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
+| System Services: Stop       |      |      | Dependes on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
+| System Services: Restart    |      |      | Dependes on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
+| System Services: Autostart  |      |      | Dependes on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | OK |
+| System Modules: Details     |      |      | OK |           |    |
+| System Modules: Load Modules |      |      | OK |           |    |
+| System Modules: Unload      |      |      | OK |           |    |
 | **Administration Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Audit Rules: Details     |      |      |              |           |    |
 | Audit Rules: Load        |      |      |              |           |    |
