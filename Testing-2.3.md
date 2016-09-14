@@ -71,15 +71,15 @@ Please, make sure to test on different browsers and also on mobile ones
 | Audit Rules: Unload      |      |      | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) |           | View only mode |
 | Audit Rules: Persist     |      |      | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) |           | View only mode |
 | Audit Rules: Unpersist   |      |      | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) |           | View only mode |
-| Configuration Backup: Generate Default Backup    |      |      |              |           | OK |
-| Configuration Backup: Generate Custom Backup     |      |      |              |           | OK |
-| Configuration Backup: Paths     |      |      |              |           | OK |
-| Configuration Backup: Download     |      |      |              |           | OK |
-| Configuration Backup: Remove     |      |      |              |           | OK |
-| Power Options                    |      |      |              |           | OK |
-| User Management: Add User        |      |      |              |           | OK |
-| User Management: Remove User     |      |      |              |           | OK |
-| User Management: Change Password |      |      |              |           | OK |
+| Configuration Backup: Generate Default Backup    |      |      | OK |           | OK |
+| Configuration Backup: Generate Custom Backup     |      |      | OK |           | OK |
+| Configuration Backup: Paths     |      |      | OK |           | OK |
+| Configuration Backup: Download     |      |      | OK |           | OK |
+| Configuration Backup: Remove     |      |      | OK |           | OK |
+| Power Options                    |      |      | OK |           | OK |
+| User Management: Add User        |      |      | OK |           | OK |
+| User Management: Remove User     |      |      | OK |           | OK |
+| User Management: Change Password |      |      | OK |           | OK |
 | **Server Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Platform Management: Add Server |      |      |              |           | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) |
 | System Platform Management: Power On   |      |      |              |           | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
