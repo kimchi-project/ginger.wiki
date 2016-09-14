@@ -84,4 +84,4 @@ Please, make sure to test on different browsers and also on mobile ones
 | System Platform Management: Add Server |      |      |              |           | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) |
 | System Platform Management: Power On   |      |      |              |           | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
 | System Platform Management: Power Off  |      |      |              |           | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
-| System Platform Management: Update IPMI credentials |      |      |              |        | Depends on V      |
+| System Platform Management: Update IPMI credentials |      |      |              |        | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
