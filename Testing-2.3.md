@@ -63,8 +63,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | System Services: Restart    |      |Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403)| Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
 | System Services: Autostart  |      |Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403)| Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | OK |
 | System Modules: Details     |      | OK | OK |           | OK |
-| System Modules: Load Modules |      |      | OK |          | [#405](https://github.com/kimchi-project/ginger/issues/405) [#406](https://github.com/kimchi-project/ginger/issues/406)    |
-| System Modules: Unload      |      |      | OK |           | OK |
+| System Modules: Load Modules |      | OK | OK |          | [#405](https://github.com/kimchi-project/ginger/issues/405) [#406](https://github.com/kimchi-project/ginger/issues/406)    |
+| System Modules: Unload      |      | OK | OK |           | OK |
 | **Administration Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Audit Rules: Details     |      |      | [#407](https://github.com/kimchi-project/ginger/issues/407) |           | OK |
 | Audit Rules: Load        |      |      | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) |           | View only mode |
