@@ -46,7 +46,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Volume Group: Details       |      | OK | OK |           |    |
 | Volume Group: Add VG        |      |[#398] (https://github.com/kimchi-project/ginger/issues/398)|[#398] (https://github.com/kimchi-project/ginger/issues/398)|           |    |
 | Volume Group: Resize VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)|[#398] (https://github.com/kimchi-project/ginger/issues/398)|           |    |
-| Volume Group: Delete VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)|              |           |    |
+| Volume Group: Delete VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)| OK |           |    |
 | File Systems: Info          |      | OK | OK |           |    |
 | File Systems: Mount         |      |      |              |           |    |
 | File Systems: Unmount       |      |      |              |           |    |
