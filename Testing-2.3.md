@@ -57,7 +57,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | SAN Adapters: Info          |      | OK | OK |           |    |
 | iSCSI: Info                 |      |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|           |    |
 | **System Services Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| System Services: Details    |      |      |              |           |    |
+| System Services: Details    |      |      | [#403] (https://github.com/kimchi-project/ginger/issues/403) |           |    |
 | System Services: Start      |      |      |              |           |    |
 | System Services: Stop       |      |      |              |           |    |
 | System Services: Restart    |      |      |              |           |    |
