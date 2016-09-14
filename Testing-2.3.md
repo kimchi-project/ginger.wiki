@@ -58,10 +58,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | iSCSI: Info                 |      |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|           |    |
 | **System Services Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Services: Details    |      |      | [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | OK |
-| System Services: Start      |      |      | Dependes on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
-| System Services: Stop       |      |      | Dependes on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
-| System Services: Restart    |      |      | Dependes on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
-| System Services: Autostart  |      |      | Dependes on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | OK |
+| System Services: Start      |      |      | Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
+| System Services: Stop       |      |      | Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
+| System Services: Restart    |      |      | Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
+| System Services: Autostart  |      |      | Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | OK |
 | System Modules: Details     |      |      | OK |           |    |
 | System Modules: Load Modules |      |      | OK |           |    |
 | System Modules: Unload      |      |      | OK |           |    |
