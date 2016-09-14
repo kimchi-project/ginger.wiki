@@ -47,15 +47,15 @@ Please, make sure to test on different browsers and also on mobile ones
 | Volume Group: Add VG        |      |[#398] (https://github.com/kimchi-project/ginger/issues/398)|[#398] (https://github.com/kimchi-project/ginger/issues/398)|           |    |
 | Volume Group: Resize VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)|[#398] (https://github.com/kimchi-project/ginger/issues/398)|           |    |
 | Volume Group: Delete VG     |      |Depends on [#398] (https://github.com/kimchi-project/ginger/issues/398)|              |           |    |
-| File Systems: Info          |      |      | OK |           |    |
+| File Systems: Info          |      | OK | OK |           |    |
 | File Systems: Mount         |      |      |              |           |    |
 | File Systems: Unmount       |      |      |              |           |    |
-| Swap Devices: Info          |      |      |  OK |           |    |
+| Swap Devices: Info          |      | OK |  OK |           |    |
 | Swap Devices: Add           |      |      |              |           |    |
 | Swap Devices: Delete        |      |      |              |           |    |
-| Storage Devices: Info       |      |      |[#399] (https://github.com/kimchi-project/ginger/issues/399)|           |    |
-| SAN Adapters: Info          |      |      | OK |           |    |
-| iSCSI: Info                 |      |      |[#400] (https://github.com/kimchi-project/ginger/issues/400)|           |    |
+| Storage Devices: Info       |      |[#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] (https://github.com/kimchi-project/ginger/issues/399)|           |    |
+| SAN Adapters: Info          |      | OK | OK |           |    |
+| iSCSI: Info                 |      |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|           |    |
 | **System Services Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Services: Details    |      |      |              |           |    |
 | System Services: Start      |      |      |              |           |    |
