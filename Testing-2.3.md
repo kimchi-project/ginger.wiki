@@ -57,12 +57,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | SAN Adapters: Info          |      | OK | OK |           |    |
 | iSCSI: Info                 |      |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|           |    |
 | **System Services Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| System Services: Details    |      |      | [#403] (https://github.com/kimchi-project/ginger/issues/403) |           |    |
-| System Services: Start      |      |      |              |           |    |
-| System Services: Stop       |      |      |              |           |    |
-| System Services: Restart    |      |      |              |           |    |
-| System Services: Autostart  |      |      |              |           |    |
-| System Services: Autostart  |      |      |              |           |    |
+| System Services: Details    |      |      | [#403] (https://github.com/kimchi-project/ginger/issues/403) |           | OK |
+| System Services: Start      |      |      |              |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
+| System Services: Stop       |      |      |              |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
+| System Services: Restart    |      |      |              |           | [#404](https://github.com/kimchi-project/ginger/issues/404) |
+| System Services: Autostart  |      |      |              |           | OK |
 | System Modules: Details     |      |      |              |           |    |
 | System Modules: Load Modules |      |      |              |           |    |
 | System Modules: Unload      |      |      |              |           |    |
