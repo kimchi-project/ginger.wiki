@@ -72,14 +72,15 @@ Please, make sure to test on different browsers and also on mobile ones
 | Audit Rules: Unload      |      |      |              |           |    |
 | Audit Rules: Persist     |      |      |              |           |    |
 | Audit Rules: Unpersist   |      |      |              |           |    |
-| Configuration Backup: Generate Default Backup     |      |      |              |           |    |
-| Configuration Backup: Generate Custom Backup     |      |      |              |           |    |
-| Configuration Backup: Paths     |      |      |              |           |    |
-| Configuration Backup: Download     |      |      |              |           |    |
-| Configuration Backup: Remove     |      |      |              |           |    |
-| User Management: Add User        |      |      |              |           |    |
-| User Management: Remove User     |      |      |              |           |    |
-| User Management: Change Password |      |      |              |           |    |
+| Configuration Backup: Generate Default Backup    |      |      |              |           | OK |
+| Configuration Backup: Generate Custom Backup     |      |      |              |           | OK |
+| Configuration Backup: Paths     |      |      |              |           | OK |
+| Configuration Backup: Download     |      |      |              |           | OK |
+| Configuration Backup: Remove     |      |      |              |           | OK |
+| Power Options                    |      |      |              |           | OK |
+| User Management: Add User        |      |      |              |           | OK |
+| User Management: Remove User     |      |      |              |           | OK |
+| User Management: Change Password |      |      |              |           | OK |
 | **Server Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Platform Management: Add Server |      |      |              |           |    |
 | System Platform Management: Power On   |      |      |              |           |    |
