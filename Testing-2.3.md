@@ -76,10 +76,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Configuration Backup: Paths      | OK | OK | OK | OK | OK |
 | Configuration Backup: Download   | OK | OK | OK | OK | OK |
 | Configuration Backup: Batch Delete | OK | OK | OK | OK | OK |
-| Power Options                    |      | OK | OK | OK | OK |
-| User Management: Add User        |      | OK | OK | OK | OK |
-| User Management: Remove User     |      | OK | OK | OK | OK |
-| User Management: Change Password |      | OK | OK | OK | OK |
+| Power Options                    | OK | OK | OK | OK | OK |
+| User Management: Add User        | OK | OK | OK | OK | OK |
+| User Management: Remove User     | OK | OK | OK | OK | OK |
+| User Management: Change Password | OK | OK | OK | OK | OK |
 | **Server Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Platform Management: Add Server |      | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409)  | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) |
 | System Platform Management: Power On   | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)|Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)| Depends on [#409](https://github.com/kimchi-project/ginger/issues/409) | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)  | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
