@@ -20,7 +20,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen                       | OK | OK | OK | OK | OK |
 | make                          | OK | OK | OK | OK | OK |
 | make check                    | [#388](https://github.com/kimchi-project/ginger/issues/388) |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) |   [#411](https://github.com/kimchi-project/ginger/issues/411) [#412](https://github.com/kimchi-project/ginger/issues/412)        | [#388](https://github.com/kimchi-project/ginger/issues/388) |
-| make rpm / make deb           |      |[#391](https://github.com/kimchi-project/ginger/issues/391)| OK | OK | OK |
+| make rpm / make deb           | [#391](https://github.com/kimchi-project/ginger/issues/391) |[#391](https://github.com/kimchi-project/ginger/issues/391)| OK | OK | OK |
 | rpm / deb install             |      | OK | OK | [#413](https://github.com/kimchi-project/ginger/issues/413) | OK |
 | rpm / deb uninstall           |      | OK | OK | OK | OK |
 | autogen from dist tarball     |      | OK | OK | OK | OK |
