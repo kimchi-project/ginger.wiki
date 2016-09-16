@@ -48,8 +48,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Volume Group: Resize VG     |      | OK | OK | OK |    |
 | Volume Group: Delete VG     |      | OK | OK | OK |    |
 | File Systems: Info          |      | OK | OK | OK |    |
-| File Systems: Mount         |      |      | OK |  OK |    |
-| File Systems: Unmount       |      |      | OK | OK |    |
+| File Systems: Mount         |      | OK | OK* |  OK |    |
+| File Systems: Unmount       |      | OK | OK* | OK |    |
 | Swap Devices: Info          |      | OK |  OK | OK |    |
 | Swap Devices: Add           |      | OK |  OK | OK |
 | Swap Devices: Delete        |      | OK |  OK | OK |    |
@@ -85,3 +85,5 @@ Please, make sure to test on different browsers and also on mobile ones
 | System Platform Management: Power On   | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)|Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)| Depends on [#409](https://github.com/kimchi-project/ginger/issues/409) | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)  | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
 | System Platform Management: Power Off  | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409) |Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)| Depends on [#409](https://github.com/kimchi-project/ginger/issues/409) |  Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)  | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
 | System Platform Management: Update IPMI credentials | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409) |Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)| Depends on [#409](https://github.com/kimchi-project/ginger/issues/409) | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409) | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
+
+* Tested with Fedora 23.
