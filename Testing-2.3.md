@@ -17,9 +17,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.2 Server | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP | CentOS 7 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|:--------:|
 |         **Build/Install**         |
-| autogen                       |      | OK | OK | OK | OK |
-| make                          |      | OK | OK | OK | OK |
-| make check                    |      |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) |   [#411](https://github.com/kimchi-project/ginger/issues/411) [#412](https://github.com/kimchi-project/ginger/issues/412)        | [#388](https://github.com/kimchi-project/ginger/issues/388) |
+| autogen                       | OK | OK | OK | OK | OK |
+| make                          | OK | OK | OK | OK | OK |
+| make check                    | [#388](https://github.com/kimchi-project/ginger/issues/388) |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) |   [#411](https://github.com/kimchi-project/ginger/issues/411) [#412](https://github.com/kimchi-project/ginger/issues/412)        | [#388](https://github.com/kimchi-project/ginger/issues/388) |
 | make rpm / make deb           |      |[#391](https://github.com/kimchi-project/ginger/issues/391)| OK | OK | OK |
 | rpm / deb install             |      | OK | OK | [#413](https://github.com/kimchi-project/ginger/issues/413) | OK |
 | rpm / deb uninstall           |      | OK | OK | OK | OK |
