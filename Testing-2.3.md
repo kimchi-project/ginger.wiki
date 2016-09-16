@@ -66,11 +66,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | System Modules: Load Modules | OK | OK | OK | OK  | [#405](https://github.com/kimchi-project/ginger/issues/405) [#406](https://github.com/kimchi-project/ginger/issues/406)    |
 | System Modules: Unload      | OK | OK | OK | OK | OK |
 | **Administration Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| Audit Rules: Details     |      | OK | [#407](https://github.com/kimchi-project/ginger/issues/407) | OK  | OK |
-| Audit Rules: Load        |      | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
-| Audit Rules: Unload      |      | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
-| Audit Rules: Persist     |      | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
-| Audit Rules: Unpersist   |      | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
+| Audit Rules: Details     | OK | OK | [#407](https://github.com/kimchi-project/ginger/issues/407) | OK  | OK |
+| Audit Rules: Load        | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
+| Audit Rules: Unload      | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
+| Audit Rules: Persist     | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
+| Audit Rules: Unpersist   | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
 | Configuration Backup: Generate Default Backup    |      | OK | OK | OK | OK |
 | Configuration Backup: Generate Custom Backup     |      | OK | OK | OK | OK |
 | Configuration Backup: Paths     |      | OK | OK | OK | OK |
