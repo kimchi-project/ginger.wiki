@@ -29,10 +29,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm from dist tarball    | [#391](https://github.com/kimchi-project/ginger/issues/391) |[#392](https://github.com/kimchi-project/ginger/issues/392)| OK | OK | OK |
 | service wokd start            | OK | OK | OK | OK | OK |
 | **Network Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| Global Network Configuration: Edit gateway       |      | OK | OK | OK | OK |
-| Global Network Configuration: Add new DNS server |      | OK | OK | OK | OK |
-| Global Network Configuration: Edit DNS server    |      | OK | OK | OK | OK |
-| Global Network Configuration: Delete DNS server  |      | OK | OK | OK | OK |
+| Global Network Configuration: Edit gateway       | OK | OK | OK | OK | OK |
+| Global Network Configuration: Add new DNS server | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK | OK | OK |
+| Global Network Configuration: Edit DNS server    | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK | OK | OK |
+| Global Network Configuration: Delete DNS server  | OK | OK | OK | OK | OK |
 | Network Configuration: View interfaces           |      | OK | OK | OK | OK |
 | Network Configuration: Filter interfaces         |      | OK | OK | OK | OK |
 | Network Configuration: Add BOND interface        |      |[#396] (https://github.com/kimchi-project/ginger/issues/396)| [#395] (https://github.com/kimchi-project/ginger/issues/395) | OK |    |
