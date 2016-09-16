@@ -41,7 +41,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Network Configuration: Bring interface up        |      |[#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK |    |
 | Network Configuration: Bring interface down      |      | Depends on [#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK |    |
 | Network Configuration: Delete interface          |      | OK | [#394] (https://github.com/kimchi-project/ginger/issues/394) | OK |    |
-| Network Configuration: Restart interface         |      |Depends on [#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK |    |
+| Network Configuration: Restart interface         | [#420] (https://github.com/kimchi-project/ginger/issues/420) |Depends on [#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK |    |
 | **Storage Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Volume Group: Details       |      | OK | OK | OK |    |
 | Volume Group: Add VG        |      |[#398] (https://github.com/kimchi-project/ginger/issues/398)|[#398] (https://github.com/kimchi-project/ginger/issues/398)| OK |    |
