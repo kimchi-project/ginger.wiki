@@ -55,10 +55,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Swap Devices: Info          | OK | OK |  OK | OK |    |
 | Swap Devices: Add           | OK | OK |  OK | OK |
 | Swap Devices: Delete        | OK | OK |  OK | OK |    |
-| Storage Devices: Info       |    |[#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] (https://github.com/kimchi-project/ginger/issues/399)| [#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] |    |
+| Storage Devices: Info       | OK |[#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] (https://github.com/kimchi-project/ginger/issues/399)| [#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] |    |
 | Storage Devices: Create Partition  | [#429] (https://github.com/kimchi-project/ginger/issues/429) |   |   |   |    |
-| SAN Adapters: Info          |      | OK | OK | OK |    |
-| iSCSI: Info                 |      |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400]|    |
+| SAN Adapters: Info          | OK | OK | OK | OK |    |
+| iSCSI: Info                 | [#400] (https://github.com/kimchi-project/ginger/issues/400) |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400]|    |
 | **System Services Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Services: Details    | OK |[#403] (https://github.com/kimchi-project/ginger/issues/403)| [#403] (https://github.com/kimchi-project/ginger/issues/403) | OK | OK |
 | System Services: Start      | [#414](https://github.com/kimchi-project/ginger/issues/414) |Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403)| Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) |Depends on [#414](https://github.com/kimchi-project/ginger/issues/414)| [#404](https://github.com/kimchi-project/ginger/issues/404) |
