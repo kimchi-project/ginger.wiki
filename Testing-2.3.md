@@ -21,8 +21,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | make                          | OK | OK | OK | OK | OK |
 | make check                    | [#388](https://github.com/kimchi-project/ginger/issues/388) |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) |   [#411](https://github.com/kimchi-project/ginger/issues/411) [#412](https://github.com/kimchi-project/ginger/issues/412)        | [#388](https://github.com/kimchi-project/ginger/issues/388) |
 | make rpm / make deb           | [#391](https://github.com/kimchi-project/ginger/issues/391) |[#391](https://github.com/kimchi-project/ginger/issues/391)| OK | OK | OK |
-| rpm / deb install             |      | OK | OK | [#413](https://github.com/kimchi-project/ginger/issues/413) | OK |
-| rpm / deb uninstall           |      | OK | OK | OK | OK |
+| rpm / deb install             |    | OK | OK | [#413](https://github.com/kimchi-project/ginger/issues/413) | OK |
+| rpm / deb uninstall           |    | OK | OK | OK | OK |
 | autogen from dist tarball     | OK | OK | OK | OK | OK |
 | make from dist tarball        | OK | OK | OK | OK | OK |
 | make check from dist tarball  | [#419](https://github.com/kimchi-project/ginger/issues/419) |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) | [#411](https://github.com/kimchi-project/ginger/issues/411) [#412](https://github.com/kimchi-project/ginger/issues/412) | [#388](https://github.com/kimchi-project/ginger/issues/388) |
@@ -33,14 +33,14 @@ Please, make sure to test on different browsers and also on mobile ones
 | Global Network Configuration: Add new DNS server | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK | OK | OK |
 | Global Network Configuration: Edit DNS server    | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK | OK | OK |
 | Global Network Configuration: Delete DNS server  | OK | OK | OK | OK | OK |
-| Network Configuration: View interfaces           |      | OK | OK | OK | OK |
-| Network Configuration: Filter interfaces         |      | OK | OK | OK | OK |
-| Network Configuration: Add BOND interface        |      |[#396] (https://github.com/kimchi-project/ginger/issues/396)| [#395] (https://github.com/kimchi-project/ginger/issues/395) | OK |    |
+| Network Configuration: View interfaces           | OK | OK | OK | OK | OK |
+| Network Configuration: Filter interfaces         | OK | OK | OK | OK | OK |
+| Network Configuration: Add BOND interface        | [#423] (https://github.com/kimchi-project/ginger/issues/423) |[#396] (https://github.com/kimchi-project/ginger/issues/396)| [#395] (https://github.com/kimchi-project/ginger/issues/395) | OK |    |
 | Network Configuration: Add VLAN interface        | OK | OK | [#395] (https://github.com/kimchi-project/ginger/issues/395) | OK |    |
 | Network Configuration: Edit interface settings   | [#422] (https://github.com/kimchi-project/ginger/issues/422) | OK | [#390] (https://github.com/kimchi-project/ginger/issues/390) | OK |    |
 | Network Configuration: Bring interface up        | [#421] (https://github.com/kimchi-project/ginger/issues/421) |[#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK |    |
-| Network Configuration: Bring interface down      |      | Depends on [#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK |    |
-| Network Configuration: Delete interface          |      | OK | [#394] (https://github.com/kimchi-project/ginger/issues/394) | OK |    |
+| Network Configuration: Bring interface down      | OK | Depends on [#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK |    |
+| Network Configuration: Delete interface          | OK | OK | [#394] (https://github.com/kimchi-project/ginger/issues/394) | OK |    |
 | Network Configuration: Restart interface         | [#420] (https://github.com/kimchi-project/ginger/issues/420) |Depends on [#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK |    |
 | **Storage Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Volume Group: Details       |      | OK | OK | OK |    |
