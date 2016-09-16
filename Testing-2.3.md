@@ -71,11 +71,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Audit Rules: Unload      | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
 | Audit Rules: Persist     | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
 | Audit Rules: Unpersist   | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
-| Configuration Backup: Generate Default Backup    |      | OK | OK | OK | OK |
-| Configuration Backup: Generate Custom Backup     |      | OK | OK | OK | OK |
-| Configuration Backup: Paths     |      | OK | OK | OK | OK |
-| Configuration Backup: Download     |      | OK | OK | OK | OK |
-| Configuration Backup: Remove     |      | OK | OK | OK | OK |
+| Configuration Backup: Generate Default Backup    | OK | OK | OK | OK | OK |
+| Configuration Backup: Generate Custom Backup     | OK | OK | OK | OK | OK |
+| Configuration Backup: Paths      | OK | OK | OK | OK | OK |
+| Configuration Backup: Download   | OK | OK | OK | OK | OK |
+| Configuration Backup: Batch Delete | OK | OK | OK | OK | OK |
 | Power Options                    |      | OK | OK | OK | OK |
 | User Management: Add User        |      | OK | OK | OK | OK |
 | User Management: Remove User     |      | OK | OK | OK | OK |
