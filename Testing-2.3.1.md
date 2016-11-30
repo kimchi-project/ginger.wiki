@@ -22,7 +22,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 |         **Build/Install**         |
 | autogen                       | OK | OK | OK | OK | OK |
 | make                          | OK | OK | OK | OK | OK |
-| make check                    | [#388](https://github.com/kimchi-project/ginger/issues/388) |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) |   [#411](https://github.com/kimchi-project/ginger/issues/411) [#412](https://github.com/kimchi-project/ginger/issues/412)        | [#388](https://github.com/kimchi-project/ginger/issues/388) |
+| make check                    | [#388](https://github.com/kimchi-project/ginger/issues/388) |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) |   [#411](https://github.com/kimchi-project/ginger/issues/411) [#412](https://github.com/kimchi-project/ginger/issues/412)        | [#493](https://github.com/kimchi-project/ginger/issues/493) |
 | make rpm / make deb           | [#391](https://github.com/kimchi-project/ginger/issues/391) |[#391](https://github.com/kimchi-project/ginger/issues/391)| OK | OK | OK |
 | rpm / deb install             | OK | OK | OK | [#413](https://github.com/kimchi-project/ginger/issues/413) | OK |
 | rpm / deb uninstall           | OK | OK | OK | OK | OK |
