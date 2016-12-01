@@ -58,7 +58,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Swap Devices: Info          | OK | OK |  OK | OK | OK |
 | Swap Devices: Add           | OK | OK |  OK | OK | [#496](https://github.com/kimchi-project/ginger/issues/496)
 | Swap Devices: Delete        | OK | OK |  OK | OK | OK |
-| Storage Devices: Info       | OK |[#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] (https://github.com/kimchi-project/ginger/issues/399)| [#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] | OK |
+| Storage Devices: Info       | OK |[#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] (https://github.com/kimchi-project/ginger/issues/399)| [#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399](https://github.com/kimchi-project/ginger/issues/399) |
 | Storage Devices: Create Partition  | [#429] (https://github.com/kimchi-project/ginger/issues/429) |   |   |   |    |
 | SAN Adapters: Info          | OK | OK | OK | OK |    |
 | iSCSI: Info                 | [#400] (https://github.com/kimchi-project/ginger/issues/400) |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400]|    |
