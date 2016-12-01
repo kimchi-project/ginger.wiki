@@ -30,7 +30,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | make from dist tarball        | OK | OK | OK | OK | OK |
 | make check from dist tarball  | [#419](https://github.com/kimchi-project/ginger/issues/419) |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) | [#411](https://github.com/kimchi-project/ginger/issues/411) [#412](https://github.com/kimchi-project/ginger/issues/412) | [#493](https://github.com/kimchi-project/ginger/issues/493) |
 | make rpm from dist tarball    | [#391](https://github.com/kimchi-project/ginger/issues/391) |[#392](https://github.com/kimchi-project/ginger/issues/392)| OK | OK | OK |
-| service wokd start            | OK | OK | OK | OK | OK |
+| service wokd start            | OK | OK | OK | OK | [#494](https://github.com/kimchi-project/ginger/issues/494) |
 | **Network Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Global Network Configuration: Edit gateway       | OK | OK | OK | OK | OK |
 | Global Network Configuration: Add new DNS server | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK | OK | OK |
