@@ -51,14 +51,14 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Volume Group: Extend VG     | OK | OK | OK | OK | [#495](https://github.com/kimchi-project/ginger/issues/495) |
 | Volume Group: Reduce VG     | OK | OK | OK | OK | OK |
 | Volume Group: Delete VG     | OK | OK | OK | OK | OK |
-| File Systems: Info          | OK | OK | OK | OK |    |
-| File Systems: Mount local   | OK | OK | OK* | OK |    |
-| File Systems: Mount NFS     | [#428] (https://github.com/kimchi-project/ginger/issues/428) | OK | OK* |  OK |    |
-| File Systems: Unmount       | OK | OK | OK* | OK |    |
-| Swap Devices: Info          | OK | OK |  OK | OK |    |
-| Swap Devices: Add           | OK | OK |  OK | OK |
-| Swap Devices: Delete        | OK | OK |  OK | OK |    |
-| Storage Devices: Info       | OK |[#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] (https://github.com/kimchi-project/ginger/issues/399)| [#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] |    |
+| File Systems: Info          | OK | OK | OK | OK | OK |
+| File Systems: Mount local   | OK | OK | OK* | OK | OK |
+| File Systems: Mount NFS     | [#428] (https://github.com/kimchi-project/ginger/issues/428) | OK | OK* |  OK | OK |
+| File Systems: Unmount       | OK | OK | OK* | OK | OK |
+| Swap Devices: Info          | OK | OK |  OK | OK | OK |
+| Swap Devices: Add           | OK | OK |  OK | OK | [#496](https://github.com/kimchi-project/ginger/issues/496)
+| Swap Devices: Delete        | OK | OK |  OK | OK | OK |
+| Storage Devices: Info       | OK |[#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] (https://github.com/kimchi-project/ginger/issues/399)| [#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] | OK |
 | Storage Devices: Create Partition  | [#429] (https://github.com/kimchi-project/ginger/issues/429) |   |   |   |    |
 | SAN Adapters: Info          | OK | OK | OK | OK |    |
 | iSCSI: Info                 | [#400] (https://github.com/kimchi-project/ginger/issues/400) |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400]|    |
