@@ -59,7 +59,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Swap Devices: Add           | OK | OK |  OK | OK | [#496](https://github.com/kimchi-project/ginger/issues/496)
 | Swap Devices: Delete        | OK | OK |  OK | OK | OK |
 | Storage Devices: Info       | OK |[#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399] (https://github.com/kimchi-project/ginger/issues/399)| [#399] (https://github.com/kimchi-project/ginger/issues/399)|[#399](https://github.com/kimchi-project/ginger/issues/399) |
-| Storage Devices: Create Partition  | [#429] (https://github.com/kimchi-project/ginger/issues/429) |   |   |   |    |
+| Storage Devices: Create Partition  | [#429] (https://github.com/kimchi-project/ginger/issues/429) |   |   |   | [#399](https://github.com/kimchi-project/ginger/issues/399)   |
 | SAN Adapters: Info          | OK | OK | OK | OK |    |
 | iSCSI: Info                 | [#400] (https://github.com/kimchi-project/ginger/issues/400) |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400]|    |
 | **System Services Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
