@@ -47,7 +47,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Network Configuration: Restart interface         | [#420] (https://github.com/kimchi-project/ginger/issues/420) | OK | [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK | OK |
 | **Storage Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Volume Group: Details       | OK | OK | OK | OK | OK |
-| Volume Group: Add VG        | OK |[#398] (https://github.com/kimchi-project/ginger/issues/398)|[#398] (https://github.com/kimchi-project/ginger/issues/398)| OK | [#495](https://github.com/kimchi-project/ginger/issues/495)   |
+| Volume Group: Add VG        | OK | OK | OK | [#495](https://github.com/kimchi-project/ginger/issues/495)   |
 | Volume Group: Extend VG     | OK | OK | OK | OK | [#495](https://github.com/kimchi-project/ginger/issues/495) |
 | Volume Group: Reduce VG     | OK | OK | OK | OK | OK |
 | Volume Group: Delete VG     | OK | OK | OK | OK | OK |
