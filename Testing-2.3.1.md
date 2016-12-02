@@ -38,7 +38,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Global Network Configuration: Delete DNS server  | OK | OK | OK | OK | OK |
 | Network Configuration: View interfaces           | OK | OK | OK | OK | OK |
 | Network Configuration: Filter interfaces         | OK | OK | OK | OK | OK |
-| Network Configuration: Add BOND interface        | [#423] (https://github.com/kimchi-project/ginger/issues/423) |[#396] (https://github.com/kimchi-project/ginger/issues/396)| [#395] (https://github.com/kimchi-project/ginger/issues/395) | OK | OK |
+| Network Configuration: Add BOND interface        | [#423] (https://github.com/kimchi-project/ginger/issues/423) | OK | [#395] (https://github.com/kimchi-project/ginger/issues/395) | OK | OK |
 | Network Configuration: Add VLAN interface        | OK | OK | [#395] (https://github.com/kimchi-project/ginger/issues/395) | OK | OK |
 | Network Configuration: Edit interface settings   | [#422] (https://github.com/kimchi-project/ginger/issues/422) | OK | [#390] (https://github.com/kimchi-project/ginger/issues/390) | OK | OK |
 | Network Configuration: Bring interface up        | [#421] (https://github.com/kimchi-project/ginger/issues/421) |[#397] (https://github.com/kimchi-project/ginger/issues/397)| [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK | OK |
