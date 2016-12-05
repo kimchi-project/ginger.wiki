@@ -53,7 +53,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Volume Group: Delete VG     | OK | OK | OK | OK | OK |
 | File Systems: Info          | OK | OK | OK | OK | OK |
 | File Systems: Mount local   | OK | OK | OK* | OK | OK |
-| File Systems: Mount NFS     | [#428] (https://github.com/kimchi-project/ginger/issues/428) | OK | OK* |  OK | OK |
+| File Systems: Mount NFS     | [#428] (https://github.com/kimchi-project/ginger/issues/428) | [#428] (https://github.com/kimchi-project/ginger/issues/428) | OK* |  OK | OK |
 | File Systems: Unmount       | OK | OK | OK* | OK | OK |
 | Swap Devices: Info          | OK | OK |  OK | OK | OK |
 | Swap Devices: Add           | OK | OK |  OK | OK | [#496](https://github.com/kimchi-project/ginger/issues/496)
