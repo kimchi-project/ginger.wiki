@@ -72,11 +72,11 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | System Modules: Load Modules | OK | OK | OK | OK  | OK |
 | System Modules: Unload      | OK | OK | OK | OK | OK |
 | **Administration Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| Audit Rules: Details     | OK | OK | [#407](https://github.com/kimchi-project/ginger/issues/407) | OK  | OK |
-| Audit Rules: Load        | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
-| Audit Rules: Unload      | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
-| Audit Rules: Persist     | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
-| Audit Rules: Unpersist   | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
+| Audit Rules: Details     | OK | OK | (disabled) | OK  | OK |
+| Audit Rules: Load        | View only mode | View only mode | (disabled) | View only mode | View only mode |
+| Audit Rules: Unload      | View only mode | View only mode | (disabled) | View only mode | View only mode |
+| Audit Rules: Persist     | View only mode | View only mode | (disabled) | View only mode | View only mode |
+| Audit Rules: Unpersist   | View only mode | View only mode | (disabled) | View only mode | View only mode |
 | Configuration Backup: Generate Default Backup    | OK | OK | OK | OK | OK |
 | Configuration Backup: Generate Custom Backup     | OK | OK | OK | OK | OK |
 | Configuration Backup: Paths      | OK | OK | OK | OK | OK |
