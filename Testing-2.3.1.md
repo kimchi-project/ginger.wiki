@@ -33,8 +33,8 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | service wokd start            | OK | OK | OK | OK | [#494](https://github.com/kimchi-project/ginger/issues/494) |
 | **Network Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Global Network Configuration: Edit gateway       | OK | OK | OK | OK | OK |
-| Global Network Configuration: Add new DNS server | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK | OK | OK |
-| Global Network Configuration: Edit DNS server    | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK | OK | OK |
+| Global Network Configuration: Add new DNS server | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK |
+| Global Network Configuration: Edit DNS server    | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK |
 | Global Network Configuration: Delete DNS server  | OK | OK | OK | OK | OK |
 | Network Configuration: View interfaces           | OK | OK | OK | OK | OK |
 | Network Configuration: Filter interfaces         | OK | OK | OK | OK | OK |
