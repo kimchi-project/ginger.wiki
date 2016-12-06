@@ -41,8 +41,8 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Network Configuration: Add BOND interface        | [#423] (https://github.com/kimchi-project/ginger/issues/423) | OK | [#395] (https://github.com/kimchi-project/ginger/issues/395) | OK | OK |
 | Network Configuration: Add VLAN interface        | OK | OK | [#395] (https://github.com/kimchi-project/ginger/issues/395) | OK | OK |
 | Network Configuration: Edit interface settings   | [#422] (https://github.com/kimchi-project/ginger/issues/422) | OK | [#390] (https://github.com/kimchi-project/ginger/issues/390) | OK | OK |
-| Network Configuration: Bring interface up        | [#421] (https://github.com/kimchi-project/ginger/issues/421) | OK | [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK | OK |
-| Network Configuration: Bring interface down      | [#424] (https://github.com/kimchi-project/ginger/issues/424) | OK | [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK | OK |
+| Network Configuration: Bring interface up        | [#421] (https://github.com/kimchi-project/ginger/issues/421) | OK | OK | OK | OK |
+| Network Configuration: Bring interface down      | [#424] (https://github.com/kimchi-project/ginger/issues/424) | OK | OK | OK | OK |
 | Network Configuration: Delete interface          | [#425] (https://github.com/kimchi-project/ginger/issues/425) | OK | [#394] (https://github.com/kimchi-project/ginger/issues/394) | OK | OK |
 | Network Configuration: Restart interface         | [#420] (https://github.com/kimchi-project/ginger/issues/420) | OK | [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK | OK |
 | **Storage Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
