@@ -31,7 +31,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | make check from dist tarball  | [#419](https://github.com/kimchi-project/ginger/issues/419) |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) | [#411](https://github.com/kimchi-project/ginger/issues/411) [#412](https://github.com/kimchi-project/ginger/issues/412) | [#493](https://github.com/kimchi-project/ginger/issues/493) |
 | make rpm from dist tarball    | [#391](https://github.com/kimchi-project/ginger/issues/391) | OK | OK | OK | OK |
 | service wokd start            | OK | OK | OK | OK | [#494](https://github.com/kimchi-project/ginger/issues/494) |
-| **Network Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Network Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Global Network Configuration: Edit gateway       | OK | OK | OK | OK | OK |
 | Global Network Configuration: Add new DNS server | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK | OK | OK |
 | Global Network Configuration: Edit DNS server    | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK | OK | OK |
@@ -45,7 +45,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Network Configuration: Bring interface down      | [#424] (https://github.com/kimchi-project/ginger/issues/424) | OK | [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK | OK |
 | Network Configuration: Delete interface          | [#425] (https://github.com/kimchi-project/ginger/issues/425) | OK | [#394] (https://github.com/kimchi-project/ginger/issues/394) | OK | OK |
 | Network Configuration: Restart interface         | [#420] (https://github.com/kimchi-project/ginger/issues/420) | OK | [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK | OK |
-| **Storage Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Storage Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Volume Group: Details       | OK | OK | OK | OK | OK |
 | Volume Group: Add VG        | OK | OK | OK | [#495](https://github.com/kimchi-project/ginger/issues/495)   |
 | Volume Group: Extend VG     | OK | OK | OK | OK | [#495](https://github.com/kimchi-project/ginger/issues/495) |
@@ -62,7 +62,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Storage Devices: Create Partition  | [#429] (https://github.com/kimchi-project/ginger/issues/429) | OK  |   |   | [#399](https://github.com/kimchi-project/ginger/issues/399)   |
 | SAN Adapters: Info          | OK | OK | OK | OK | OK |
 | iSCSI: Info                 | [#400] (https://github.com/kimchi-project/ginger/issues/400) | OK |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400](https://github.com/kimchi-project/ginger/issues/400)  |
-| **System Services Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **System Services Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Services: Details    | OK | OK | [#403] (https://github.com/kimchi-project/ginger/issues/403) | OK | OK |
 | System Services: Start      | [#414](https://github.com/kimchi-project/ginger/issues/414) | OK | Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) |Depends on [#414](https://github.com/kimchi-project/ginger/issues/414)| OK |
 | System Services: Stop       | [#404](https://github.com/kimchi-project/ginger/issues/404) | OK | Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) | [#414](https://github.com/kimchi-project/ginger/issues/414) | OK |
@@ -71,7 +71,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | System Modules: Details     | [#427](https://github.com/kimchi-project/ginger/issues/427) | OK | OK | OK | OK |
 | System Modules: Load Modules | OK | OK | OK | OK  | OK |
 | System Modules: Unload      | OK | OK | OK | OK | OK |
-| **Administration Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Administration Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Audit Rules: Details     | OK | OK | [#407](https://github.com/kimchi-project/ginger/issues/407) | OK  | OK |
 | Audit Rules: Load        | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
 | Audit Rules: Unload      | View only mode | View only mode | Depends on [#407](https://github.com/kimchi-project/ginger/issues/407) | View only mode | View only mode |
@@ -86,7 +86,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | User Management: Add User        | OK | OK | OK | OK | OK |
 | User Management: Remove User     | OK | OK | OK | OK | OK |
 | User Management: Change Password | OK | OK | OK | OK | OK |
-| **Server Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Server Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Platform Management: Add Server | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) | - | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409)  | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) |
 | System Platform Management: Power On   | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)| - | | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)  | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
 | System Platform Management: Power Off  | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409) | - |  |  Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)  | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
