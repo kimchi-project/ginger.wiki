@@ -61,7 +61,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Storage Devices: Info       | OK |[#501] (https://github.com/kimchi-project/ginger/issues/501)|[#399] (https://github.com/kimchi-project/ginger/issues/399)| [#501] (https://github.com/kimchi-project/ginger/issues/501)|[#399](https://github.com/kimchi-project/ginger/issues/399) |
 | Storage Devices: Create Partition  | [#429] (https://github.com/kimchi-project/ginger/issues/429) | OK  |   |   | [#399](https://github.com/kimchi-project/ginger/issues/399)   |
 | SAN Adapters: Info          | OK | OK | OK | OK | OK |
-| iSCSI: Info                 | [#400] (https://github.com/kimchi-project/ginger/issues/400) | OK |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400](https://github.com/kimchi-project/ginger/issues/400)  |
+| iSCSI: Info                 | [#400] (https://github.com/kimchi-project/ginger/issues/400) | OK | OK | [#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400](https://github.com/kimchi-project/ginger/issues/400)  |
 | **System Services Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Services: Details    | OK | OK | OK | OK | OK |
 | System Services: Start      | [#414](https://github.com/kimchi-project/ginger/issues/414) | OK | [#404] (https://github.com/kimchi-project/ginger/issues/404) [#502](https://github.com/kimchi-project/ginger/issues/502) |Depends on [#414](https://github.com/kimchi-project/ginger/issues/414)| OK |
