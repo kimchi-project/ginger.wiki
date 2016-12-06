@@ -82,7 +82,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Configuration Backup: Paths      | OK | OK | OK | OK | OK |
 | Configuration Backup: Download   | OK | OK | OK | OK | OK |
 | Configuration Backup: Batch Delete | OK | OK | OK | OK | OK |
-| Power Options                    | OK | OK | OK | OK | OK |
+| Power Options                    | OK | OK | (disabled) | OK | OK |
 | User Management: Add User        | OK | OK | OK | OK | OK |
 | User Management: Remove User     | OK | OK | OK | OK | OK |
 | User Management: Change Password | OK | OK | OK | OK | OK |
