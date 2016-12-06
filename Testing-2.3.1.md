@@ -63,11 +63,11 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | SAN Adapters: Info          | OK | OK | OK | OK | OK |
 | iSCSI: Info                 | [#400] (https://github.com/kimchi-project/ginger/issues/400) | OK |[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400](https://github.com/kimchi-project/ginger/issues/400)  |
 | **System Services Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| System Services: Details    | OK | OK | [#403] (https://github.com/kimchi-project/ginger/issues/403) | OK | OK |
-| System Services: Start      | [#414](https://github.com/kimchi-project/ginger/issues/414) | OK | Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) |Depends on [#414](https://github.com/kimchi-project/ginger/issues/414)| OK |
-| System Services: Stop       | [#404](https://github.com/kimchi-project/ginger/issues/404) | OK | Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) | [#414](https://github.com/kimchi-project/ginger/issues/414) | OK |
+| System Services: Details    | OK | OK | OK | OK | OK |
+| System Services: Start      | [#414](https://github.com/kimchi-project/ginger/issues/414) | OK | [#404] (https://github.com/kimchi-project/ginger/issues/404) |Depends on [#414](https://github.com/kimchi-project/ginger/issues/414)| OK |
+| System Services: Stop       | [#404](https://github.com/kimchi-project/ginger/issues/404) | OK | [#404](https://github.com/kimchi-project/ginger/issues/404) | [#414](https://github.com/kimchi-project/ginger/issues/414) | OK |
 | System Services: Restart    | [#426](https://github.com/kimchi-project/ginger/issues/426) [#404](https://github.com/kimchi-project/ginger/issues/404) | OK | Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) | [#404](https://github.com/kimchi-project/ginger/issues/404) | OK |
-| System Services: Autostart  | OK | OK | Depends on [#403] (https://github.com/kimchi-project/ginger/issues/403) | OK | OK |
+| System Services: Autostart  | OK | OK | OK | OK | OK |
 | System Modules: Details     | [#427](https://github.com/kimchi-project/ginger/issues/427) | OK | OK | OK | OK |
 | System Modules: Load Modules | OK | OK | OK | OK  | OK |
 | System Modules: Unload      | OK | OK | OK | OK | OK |
