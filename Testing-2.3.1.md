@@ -46,19 +46,19 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | Network Configuration: Delete interface          | [#425] (https://github.com/kimchi-project/ginger/issues/425) | OK | [#394] (https://github.com/kimchi-project/ginger/issues/394) | OK | OK |
 | Network Configuration: Restart interface         | [#420] (https://github.com/kimchi-project/ginger/issues/420) | OK | [#393] (https://github.com/kimchi-project/ginger/issues/393) | OK | OK |
 | **Storage Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| Volume Group: Details       | OK | OK | OK | OK | OK |
-| Volume Group: Add VG        | OK | OK | OK | [#495](https://github.com/kimchi-project/ginger/issues/495)   |
-| Volume Group: Extend VG     | OK | OK | OK | OK | [#495](https://github.com/kimchi-project/ginger/issues/495) |
-| Volume Group: Reduce VG     | OK | OK | OK | OK | OK |
-| Volume Group: Delete VG     | OK | OK | OK | OK | OK |
+| Volume Group: Details       | OK | OK |  | OK | OK |
+| Volume Group: Add VG        | OK | OK |  | [#495](https://github.com/kimchi-project/ginger/issues/495)   |
+| Volume Group: Extend VG     | OK | OK |  | OK | [#495](https://github.com/kimchi-project/ginger/issues/495) |
+| Volume Group: Reduce VG     | OK | OK |  | OK | OK |
+| Volume Group: Delete VG     | OK | OK |  | OK | OK |
 | File Systems: Info          | OK | OK | OK | OK | OK |
-| File Systems: Mount local   | OK | OK | OK* | OK | OK |
-| File Systems: Mount NFS     | [#428] (https://github.com/kimchi-project/ginger/issues/428) | [#428] (https://github.com/kimchi-project/ginger/issues/428) | OK* |  OK | OK |
-| File Systems: Unmount       | OK | OK | OK* | OK | OK |
+| File Systems: Mount local   | OK | OK |  | OK | OK |
+| File Systems: Mount NFS     | [#428] (https://github.com/kimchi-project/ginger/issues/428) | [#428] (https://github.com/kimchi-project/ginger/issues/428) |  |  OK | OK |
+| File Systems: Unmount       | OK | OK | OK | OK | OK |
 | Swap Devices: Info          | OK | OK |  OK | OK | OK |
 | Swap Devices: Add           | OK | OK |  OK | OK | [#496](https://github.com/kimchi-project/ginger/issues/496)
 | Swap Devices: Delete        | OK | OK |  OK | OK | OK |
-| Storage Devices: Info       | OK |[#501] (https://github.com/kimchi-project/ginger/issues/501)|[#399] (https://github.com/kimchi-project/ginger/issues/399)| [#501] (https://github.com/kimchi-project/ginger/issues/501)|[#399](https://github.com/kimchi-project/ginger/issues/399) |
+| Storage Devices: Info       | OK |[#501] (https://github.com/kimchi-project/ginger/issues/501)| OK | [#501] (https://github.com/kimchi-project/ginger/issues/501)|[#399](https://github.com/kimchi-project/ginger/issues/399) |
 | Storage Devices: Create Partition  | [#429] (https://github.com/kimchi-project/ginger/issues/429) | OK  |   |   | [#399](https://github.com/kimchi-project/ginger/issues/399)   |
 | SAN Adapters: Info          | OK | OK | OK | OK | OK |
 | iSCSI: Info                 | [#400] (https://github.com/kimchi-project/ginger/issues/400) | OK | OK | [#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400](https://github.com/kimchi-project/ginger/issues/400)  |
