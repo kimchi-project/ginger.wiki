@@ -27,10 +27,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Network Configuration: Add BOND interface        | OK | (disabled) | OK | OK |
 | Network Configuration: Add VLAN interface        | OK | (disabled) | OK | OK |
 | Network Configuration: Edit interface settings   | OK | (disabled) | OK | OK |
-| Network Configuration: Bring interface up        | OK | OK | OK | OK |
-| Network Configuration: Bring interface down      | OK | OK | OK | OK |
-| Network Configuration: Delete interface          | OK | [#394](https://github.com/kimchi-project/ginger/issues/394) | OK | OK |
-| Network Configuration: Restart interface         | OK | OK | OK | OK |
+| Network Configuration: Bring interface up        | OK | (disabled) | OK | OK |
+| Network Configuration: Bring interface down      | OK | (disabled) | OK | OK |
+| Network Configuration: Delete interface          | OK | (disabled) | OK | OK |
+| Network Configuration: Restart interface         | OK | (disabled) | OK | OK |
 | **Storage Tab** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.2 LEAP** | **CentOS 7** |
 | Volume Group: Details       | OK | OK | OK | OK |
 | Volume Group: Add VG        | OK | OK | [#495](https://github.com/kimchi-project/ginger/issues/495)   |
