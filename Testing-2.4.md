@@ -37,13 +37,13 @@ This table is copied from 2.3.1 Please, make sure that old issues are solved.
 | Global Network Configuration: Delete DNS server  | OK | OK | OK | OK | OK |
 | Network Configuration: View interfaces           | OK | OK | OK | OK | OK |
 | Network Configuration: Filter interfaces         | OK | OK | OK | OK | OK |
-| Network Configuration: Add BOND interface        | [#423] (https://github.com/kimchi-project/ginger/issues/423) | OK | [#395] (https://github.com/kimchi-project/ginger/issues/395) | OK | OK |
-| Network Configuration: Add VLAN interface        | OK | OK | [#395] (https://github.com/kimchi-project/ginger/issues/395) | OK | OK |
-| Network Configuration: Edit interface settings   | [#422] (https://github.com/kimchi-project/ginger/issues/422) | OK | [#390] (https://github.com/kimchi-project/ginger/issues/390) | OK | OK |
-| Network Configuration: Bring interface up        | [#421] (https://github.com/kimchi-project/ginger/issues/421) | OK | OK | OK | OK |
-| Network Configuration: Bring interface down      | [#424] (https://github.com/kimchi-project/ginger/issues/424) | OK | OK | OK | OK |
-| Network Configuration: Delete interface          | [#425] (https://github.com/kimchi-project/ginger/issues/425) | OK | [#394] (https://github.com/kimchi-project/ginger/issues/394) | OK | OK |
-| Network Configuration: Restart interface         | [#420] (https://github.com/kimchi-project/ginger/issues/420) | OK | OK | OK | OK |
+| Network Configuration: Add BOND interface        | [#423](https://github.com/kimchi-project/ginger/issues/423) | OK | [#395](https://github.com/kimchi-project/ginger/issues/395) | OK | OK |
+| Network Configuration: Add VLAN interface        | OK | OK | [#395](https://github.com/kimchi-project/ginger/issues/395) | OK | OK |
+| Network Configuration: Edit interface settings   | [#422](https://github.com/kimchi-project/ginger/issues/422) | OK | [#390](https://github.com/kimchi-project/ginger/issues/390) | OK | OK |
+| Network Configuration: Bring interface up        | [#421](https://github.com/kimchi-project/ginger/issues/421) | OK | OK | OK | OK |
+| Network Configuration: Bring interface down      | [#424](https://github.com/kimchi-project/ginger/issues/424) | OK | OK | OK | OK |
+| Network Configuration: Delete interface          | [#425](https://github.com/kimchi-project/ginger/issues/425) | OK | [#394](https://github.com/kimchi-project/ginger/issues/394) | OK | OK |
+| Network Configuration: Restart interface         | [#420](https://github.com/kimchi-project/ginger/issues/420) | OK | OK | OK | OK |
 | **Storage Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Volume Group: Details       | OK | OK | OK | OK | OK |
 | Volume Group: Add VG        | OK | OK | OK | [#495](https://github.com/kimchi-project/ginger/issues/495)   |
@@ -58,7 +58,7 @@ This table is copied from 2.3.1 Please, make sure that old issues are solved.
 | Swap Devices: Add           | OK | OK |  OK | OK | [#496](https://github.com/kimchi-project/ginger/issues/496)
 | Swap Devices: Delete        | OK | OK |  OK | OK | OK |
 | Storage Devices: Info       | OK |[#501](https://github.com/kimchi-project/ginger/issues/501)| [#501](https://github.com/kimchi-project/ginger/issues/501) | [#501](https://github.com/kimchi-project/ginger/issues/501) |[#399](https://github.com/kimchi-project/ginger/issues/399) |
-| Storage Devices: Create Partition  | [#429](https://github.com/kimchi-project/ginger/issues/429) | OK  | Depends on [#501] (https://github.com/kimchi-project/ginger/issues/501) |   | [#399](https://github.com/kimchi-project/ginger/issues/399)   |
+| Storage Devices: Create Partition  | [#429](https://github.com/kimchi-project/ginger/issues/429) | OK  | Depends on [#501](https://github.com/kimchi-project/ginger/issues/501) |   | [#399](https://github.com/kimchi-project/ginger/issues/399)   |
 | SAN Adapters: Info          | OK | OK | OK | OK | OK |
 | iSCSI: Info                 | [#400](https://github.com/kimchi-project/ginger/issues/400) | OK | OK | [#400](https://github.com/kimchi-project/ginger/issues/400)|[#400](https://github.com/kimchi-project/ginger/issues/400)  |
 | **System Services Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
