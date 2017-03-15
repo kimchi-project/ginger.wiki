@@ -19,8 +19,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | service wokd start            | OK | OK | OK | [#494](https://github.com/kimchi-project/ginger/issues/494) |
 | **Network Tab** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.2 LEAP** | **CentOS 7** |
 | Global Network Configuration: Edit gateway       | OK | OK | OK | OK |
-| Global Network Configuration: Add new DNS server | OK | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK |
-| Global Network Configuration: Edit DNS server    | OK | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK |
+| Global Network Configuration: Add new DNS server | OK | OK | OK | OK |
+| Global Network Configuration: Edit DNS server    | OK | OK | OK | OK |
 | Global Network Configuration: Delete DNS server  | OK | OK | OK | OK |
 | Network Configuration: View interfaces           | OK | OK | OK | OK |
 | Network Configuration: Filter interfaces         | OK | OK | OK | OK |
