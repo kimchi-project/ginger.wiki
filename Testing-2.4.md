@@ -17,7 +17,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check from dist tarball  |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) | [#411](https://github.com/kimchi-project/ginger/issues/411) [#412](https://github.com/kimchi-project/ginger/issues/412) | [#493](https://github.com/kimchi-project/ginger/issues/493) |
 | make rpm from dist tarball    | OK | OK | OK | OK |
 | service wokd start            | OK | OK | OK | [#494](https://github.com/kimchi-project/ginger/issues/494) |
-| **Network Tab** | | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.2 LEAP** | **CentOS 7** |
+| **Network Tab** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.2 LEAP** | **CentOS 7** |
 | Global Network Configuration: Edit gateway       | OK | OK | OK | OK |
 | Global Network Configuration: Add new DNS server | OK | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK |
 | Global Network Configuration: Edit DNS server    | OK | [#370](https://github.com/kimchi-project/ginger/issues/370) | OK | OK |
