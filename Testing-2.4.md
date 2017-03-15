@@ -68,7 +68,7 @@ This table is copied from 2.3.1 Please, make sure that old issues are solved.
 | System Services: Restart    | [#426](https://github.com/kimchi-project/ginger/issues/426) [#404](https://github.com/kimchi-project/ginger/issues/404) | OK | OK | [#404](https://github.com/kimchi-project/ginger/issues/404) | OK |
 | System Services: Autostart  | OK | OK | OK | OK | OK |
 | System Modules: Details     | [#427](https://github.com/kimchi-project/ginger/issues/427) | OK | OK | OK | OK |
-| System Modules: Load Modules | OK | OK | [#532](https://github.com/kimchi-project/ginger/issues/532) | OK  | OK |
+| System Modules: Load Modules | OK | OK | [#532](https://github.com/kimchi-project/ginger/issues/532) [#533](https://github.com/kimchi-project/ginger/issues/533) | OK  | OK |
 | System Modules: Unload      | OK | OK | OK | OK | OK |
 | **Administration Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Audit Rules: Details     | OK | OK | (disabled) | OK  | OK |
