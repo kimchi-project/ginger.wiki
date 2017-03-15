@@ -84,7 +84,7 @@ This table is copied from 2.3.1 Please, make sure that old issues are solved.
 | Configuration Backup: Batch Delete | OK | OK | OK | OK | OK |
 | Power Options                    | OK | OK | (disabled) | OK | OK |
 | User Management: Add User        | OK | OK | OK | OK | OK |
-| User Management: Remove User     | OK | OK |  | OK | OK |
+| User Management: Remove User     | OK | OK | [#534](https://github.com/kimchi-project/ginger/issues/534) | OK | OK |
 | User Management: Change Password | OK | OK | OK | OK | OK |
 | **Server Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Platform Management: Add Server | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) | (disabled) | (disabled) | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409)  | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) |
