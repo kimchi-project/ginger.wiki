@@ -52,18 +52,18 @@ This table is copied from 2.3.1 Please, make sure that old issues are solved.
 | Volume Group: Delete VG     | OK | OK | OK | OK | OK |
 | File Systems: Info          | OK | OK | OK | OK | OK |
 | File Systems: Mount local   | OK | OK | [#503](https://github.com/kimchi-project/ginger/issues/503) | OK | OK |
-| File Systems: Mount NFS     | [#428] (https://github.com/kimchi-project/ginger/issues/428) | OK |  |  OK | OK |
+| File Systems: Mount NFS     | [#428](https://github.com/kimchi-project/ginger/issues/428) | OK |  |  OK | OK |
 | File Systems: Unmount       | OK | OK | OK | OK | OK |
 | Swap Devices: Info          | OK | OK |  OK | OK | OK |
 | Swap Devices: Add           | OK | OK |  OK | OK | [#496](https://github.com/kimchi-project/ginger/issues/496)
 | Swap Devices: Delete        | OK | OK |  OK | OK | OK |
-| Storage Devices: Info       | OK |[#501] (https://github.com/kimchi-project/ginger/issues/501)| [#501] (https://github.com/kimchi-project/ginger/issues/501) | [#501] (https://github.com/kimchi-project/ginger/issues/501)|[#399](https://github.com/kimchi-project/ginger/issues/399) |
-| Storage Devices: Create Partition  | [#429] (https://github.com/kimchi-project/ginger/issues/429) | OK  | Depends on [#501] (https://github.com/kimchi-project/ginger/issues/501) |   | [#399](https://github.com/kimchi-project/ginger/issues/399)   |
+| Storage Devices: Info       | OK |[#501](https://github.com/kimchi-project/ginger/issues/501)| [#501](https://github.com/kimchi-project/ginger/issues/501) | [#501](https://github.com/kimchi-project/ginger/issues/501) |[#399](https://github.com/kimchi-project/ginger/issues/399) |
+| Storage Devices: Create Partition  | [#429](https://github.com/kimchi-project/ginger/issues/429) | OK  | Depends on [#501] (https://github.com/kimchi-project/ginger/issues/501) |   | [#399](https://github.com/kimchi-project/ginger/issues/399)   |
 | SAN Adapters: Info          | OK | OK | OK | OK | OK |
-| iSCSI: Info                 | [#400] (https://github.com/kimchi-project/ginger/issues/400) | OK | OK | [#400] (https://github.com/kimchi-project/ginger/issues/400)|[#400](https://github.com/kimchi-project/ginger/issues/400)  |
+| iSCSI: Info                 | [#400](https://github.com/kimchi-project/ginger/issues/400) | OK | OK | [#400](https://github.com/kimchi-project/ginger/issues/400)|[#400](https://github.com/kimchi-project/ginger/issues/400)  |
 | **System Services Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Services: Details    | OK | OK | OK | OK | OK |
-| System Services: Start      | [#414](https://github.com/kimchi-project/ginger/issues/414) | OK | [#404] (https://github.com/kimchi-project/ginger/issues/404) [#502](https://github.com/kimchi-project/ginger/issues/502) |Depends on [#414](https://github.com/kimchi-project/ginger/issues/414)| OK |
+| System Services: Start      | [#414](https://github.com/kimchi-project/ginger/issues/414) | OK | [#404](https://github.com/kimchi-project/ginger/issues/404) [#502](https://github.com/kimchi-project/ginger/issues/502) |Depends on [#414](https://github.com/kimchi-project/ginger/issues/414)| OK |
 | System Services: Stop       | [#404](https://github.com/kimchi-project/ginger/issues/404) | OK | [#404](https://github.com/kimchi-project/ginger/issues/404) [#502](https://github.com/kimchi-project/ginger/issues/502) | [#414](https://github.com/kimchi-project/ginger/issues/414) | OK |
 | System Services: Restart    | [#426](https://github.com/kimchi-project/ginger/issues/426) [#404](https://github.com/kimchi-project/ginger/issues/404) | OK | OK | [#404](https://github.com/kimchi-project/ginger/issues/404) | OK |
 | System Services: Autostart  | OK | OK | OK | OK | OK |
@@ -83,7 +83,7 @@ This table is copied from 2.3.1 Please, make sure that old issues are solved.
 | Configuration Backup: Batch Delete | OK | OK | OK | OK | OK |
 | Power Options                    | OK | OK | (disabled) | OK | OK |
 | User Management: Add User        | OK | OK | OK | OK | OK |
-| User Management: Remove User     | OK | OK | OK | OK | OK |
+| User Management: Remove User     | OK | OK |  | OK | OK |
 | User Management: Change Password | OK | OK | OK | OK | OK |
 | **Server Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | System Platform Management: Add Server | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) | (disabled) | (disabled) | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409)  | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) |
