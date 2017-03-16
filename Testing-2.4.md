@@ -72,9 +72,4 @@ Please, make sure to test on different browsers and also on mobile ones
 | User Management: Add User        | OK | OK | OK | OK |
 | User Management: Remove User     | OK | [#534](https://github.com/kimchi-project/ginger/issues/534) | OK | OK |
 | User Management: Change Password | OK | OK | OK | OK |
-| User Management: Refresh         |    | [#535](https://github.com/kimchi-project/ginger/issues/535) |    |    |
-| **Server Tab** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| System Platform Management: Add Server | (disabled) | (disabled) | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409)  | [#408](https://github.com/kimchi-project/ginger/issues/408) [#409](https://github.com/kimchi-project/ginger/issues/409) |
-| System Platform Management: Power On   | (disabled) | (disabled) | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)  | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
-| System Platform Management: Power Off  | (disabled) | (disabled) |  Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)  | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)   |
-| System Platform Management: Update IPMI credentials | (disabled) | (disabled) | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409) | Depends on [#409](https://github.com/kimchi-project/ginger/issues/409)  |
+| User Management: Refresh         |    | [#535](https://github.com/kimchi-project/ginger/issues/535) | OK   |    |
