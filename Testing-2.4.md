@@ -8,7 +8,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen                       | OK | OK | OK | OK |
 | make                          | OK | OK | OK | OK |
 | make check                    |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) |   [#411](https://github.com/kimchi-project/ginger/issues/411) | [#493](https://github.com/kimchi-project/ginger/issues/493) |
-| make check without sudo       |    |    |    |   |
+| make check without sudo       |    |    |  [#536](https://github.com/kimchi-project/ginger/issues/536)  |   |
 | make rpm / make deb           | OK | OK | OK | OK |
 | rpm / deb install             | OK | OK | [#413](https://github.com/kimchi-project/ginger/issues/413) | OK |
 | rpm / deb uninstall           | OK | OK | OK | OK |
