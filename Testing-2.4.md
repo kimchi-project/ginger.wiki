@@ -58,10 +58,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | System Modules: Load Modules | OK | [#532](https://github.com/kimchi-project/ginger/issues/532) [#533](https://github.com/kimchi-project/ginger/issues/533) | OK  | OK |
 | System Modules: Unload      | OK | OK | OK | OK |
 | **Administration Tab** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| Audit Rules: Details     | OK | (disabled) | OK  | OK |
-| Audit Rules: Load        | View only mode | (disabled) | View only mode | View only mode |
-| Audit Rules: Unload      | View only mode | (disabled) | View only mode | View only mode |
-| Audit Rules: Persist     | View only mode | (disabled) | View only mode | View only mode |
+| Audit Rules: Details     | OK | OK | OK  | OK |
+| Audit Rules: Load        | View only mode | OK | View only mode | View only mode |
+| Audit Rules: Unload      | View only mode | OK | View only mode | View only mode |
+| Audit Rules: Persist     | View only mode | OK | View only mode | View only mode |
 | Audit Rules: Unpersist   | View only mode | (disabled) | View only mode | View only mode |
 | Configuration Backup: Generate Default Backup    | OK | OK | OK | OK |
 | Configuration Backup: Generate Custom Backup     | OK | OK | OK | OK |
