@@ -38,8 +38,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Volume Group: Reduce VG     | OK | OK | OK | OK |
 | Volume Group: Delete VG     | OK | OK | OK | OK |
 | File Systems: Info          | OK | OK | OK | OK |
-| File Systems: Mount local   | OK | [#503](https://github.com/kimchi-project/ginger/issues/503) | OK | OK |
-| File Systems: Mount NFS     | OK |  |  OK | OK |
+| File Systems: Mount local   | OK | OK | OK | OK |
+| File Systems: Mount NFS     | OK | OK |  OK | OK |
 | File Systems: Unmount       | OK | OK | OK | OK |
 | Swap Devices: Info          | OK |  OK | OK | OK |
 | Swap Devices: Add           | OK |  OK | OK | [#496](https://github.com/kimchi-project/ginger/issues/496)
