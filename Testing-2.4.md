@@ -7,14 +7,14 @@ Please, make sure to test on different browsers and also on mobile ones
 |         **Build/Install**         |
 | autogen                       | OK | OK | OK | OK |
 | make                          | OK | OK | OK | OK |
-| make check                    |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) |   [#411](https://github.com/kimchi-project/ginger/issues/411) | [#493](https://github.com/kimchi-project/ginger/issues/493) |
+| make check                    |[#388](https://github.com/kimchi-project/ginger/issues/388)| OK |   [#411](https://github.com/kimchi-project/ginger/issues/411) | [#493](https://github.com/kimchi-project/ginger/issues/493) |
 | make check without sudo       |    |    |  [#536](https://github.com/kimchi-project/ginger/issues/536)  |   |
 | make rpm / make deb           | OK | OK | OK | OK |
 | rpm / deb install             | OK | OK | [#413](https://github.com/kimchi-project/ginger/issues/413) | OK |
 | rpm / deb uninstall           | OK | OK | OK | OK |
 | autogen from dist tarball     | OK | OK | OK | OK |
 | make from dist tarball        | OK | OK | OK | OK |
-| make check from dist tarball  |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#388](https://github.com/kimchi-project/ginger/issues/388) | [#411](https://github.com/kimchi-project/ginger/issues/411) | [#493](https://github.com/kimchi-project/ginger/issues/493) |
+| make check from dist tarball  |[#388](https://github.com/kimchi-project/ginger/issues/388)| [#537](https://github.com/kimchi-project/ginger/issues/537) | [#411](https://github.com/kimchi-project/ginger/issues/411) | [#493](https://github.com/kimchi-project/ginger/issues/493) |
 | make rpm from dist tarball    | OK | OK | OK | OK |
 | service wokd start            | OK | OK | OK | [#494](https://github.com/kimchi-project/ginger/issues/494) |
 | **Network Tab** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.2 LEAP** | **CentOS 7** |
