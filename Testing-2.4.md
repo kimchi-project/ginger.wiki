@@ -72,4 +72,4 @@ Please, make sure to test on different browsers and also on mobile ones
 | User Management: Add User        | OK | OK | OK | OK |
 | User Management: Remove User     | OK | [#534](https://github.com/kimchi-project/ginger/issues/534) | OK | OK |
 | User Management: Change Password | OK | OK | OK | OK |
-| User Management: Refresh         |    | [#535](https://github.com/kimchi-project/ginger/issues/535) | OK   |    |
+| User Management: Refresh         | OK | [#535](https://github.com/kimchi-project/ginger/issues/535) | OK   |    |
